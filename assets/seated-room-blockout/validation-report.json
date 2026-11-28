@@ -1,0 +1,24 @@
+{
+  "staticLayout": {
+    "status": "passed",
+    "objectsChecked": 7,
+    "method": "evaluated conservative XY bounds; rectangular reservations",
+    "motionClearance": "not-validated"
+  },
+  "sourceIntegrity": "passed",
+  "blenderVersion": "5.2.3 LTS",
+  "phase2Verification": {
+    "tests": {"command": "python3 -m unittest discover -s tests -v", "passed": 29, "failed": 0},
+    "statementLineCoverage": {"study_contract.py": 100, "preflight.py": 84, "validate_study.py": 100},
+    "unmeasuredBlenderAdapters": ["inspect_sources.py", "build_study.py", "verify_study.py"],
+    "reopenReport": "evidence/phase-2-reopen/reopen-report.json",
+    "agentVisualInspection": "Seated, top and room inspections reviewed; distinct lid rests, supported vessels, readable silhouettes and editable room/scoop observed.",
+    "userManualVerification": "pending"
+  },
+  "knownLimits": {
+    "exportChecks": "not-applicable; no GLB",
+    "motionClearance": "not-validated",
+    "responsiveFraming": "Phase 3 pending",
+    "manualApproval": "pending"
+  }
+}

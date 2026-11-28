@@ -1,2 +1,5 @@
 __pycache__/
 evidence/coverage/*.cover
+# Preserve the first local trial, but publish the verified root study only.
+evidence/phase-2-study/
+*.blend1

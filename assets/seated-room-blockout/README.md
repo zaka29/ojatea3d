@@ -1,9 +1,11 @@
 # Seated room blockout
 
-Phase 1 foundation, fresh host-terminal Blender preflight and user manual
-verification have passed; remote checkpoint publication is pending. No room
-scene, scoop, final camera/layout contract or previews have been authored yet.
-The app and original furnishing files are unchanged.
+Phase 1 foundation and user manual verification passed; its checkpoint and Git
+Notes are published. Phase 2 now supplies an editable linked room, scoop and
+static layout contract, with passing save/reopen checks and inspection renders.
+Phase 2 user verification is pending. The app and original furnishing files are
+unchanged. Responsive preview acceptance and the downstream handoff remain in
+Phase 3.
 
 ## Prerequisites and inputs
 
@@ -34,13 +36,15 @@ On another Python installation, replace the ignored standard-library directory
 with that interpreter's standard-library path. The ignore filter keeps library
 coverage out of the report. Generated `.cover` annotations are ignored by Git.
 
-Current evidence: 20 tests pass, with 100% statement-line coverage across the
-114 counted lines of `study_contract.py` and 84% across the 77 counted lines of
-`preflight.py`. Orchestration tests use real fixture files and a controlled
+Current evidence: 29 tests pass, with 100% statement-line coverage across the
+114 counted lines of `study_contract.py`, 100% across the 126 counted lines of
+`validate_study.py`, and 84% across the 77 counted lines of `preflight.py`.
+Orchestration tests use real fixture files and a controlled
 Blender subprocess boundary, including source mutation and failed inspection.
 This is not branch coverage or Blender integration coverage.
-`inspect_sources.py` Blender API paths remain uninstrumented. No Python
-linter is configured. See [Phase 1 evidence](evidence/phase-1.md).
+`inspect_sources.py`, `build_study.py` and `verify_study.py` Blender API paths
+remain uninstrumented. No Python linter is configured. See
+[Phase 1 evidence](evidence/phase-1.md) and [Phase 2 evidence](evidence/phase-2.md).
 
 ## Read-only source preflight
 
@@ -80,6 +84,76 @@ anchor matrices, and checks linked image resolution. It emits:
   This reference is maintained separately from the preflight's two generated
   JSON files.
 
+## Phase 2 authoring and saved-file verification
+
+The reviewable [editable study](seated-room-study.blend) uses six independent
+collections: Furnishings, Room shell, Scoop blockout, Reservation guides, Study
+cameras and Provisional lights. Furnishings are linked from the read-only root;
+the room shell and scoop are local editable meshes. The authoritative physical
+data is [layout-contract.json](layout-contract.json). Its status explicitly
+remains provisional. The first local trial is retained under the ignored
+`evidence/phase-2-study/`; the root study is the review artifact.
+
+From the worktree root, rebuild into a **new directory** (the script refuses
+existing study/contract/report files):
+
+```sh
+/Applications/Blender.app/Contents/MacOS/blender --background --factory-startup --python-exit-code 1 --python assets/seated-room-blockout/build_study.py -- --asset-root /Users/hamster1/projects/ojatea3d --output-dir assets/seated-room-blockout/evidence/my-phase-2-build
+```
+
+Use your own Blender executable and pinned furnishing checkout. The resolver
+is an explicit argument at build time. Saved library paths are relative to the
+study file; keep the source checkout at that relative location when reopening.
+To use another directory structure, rebuild with that asset root and reopen the
+new output. No original assets are copied or saved.
+
+Reopen the published study in a **fresh process**, compare actual dependency-graph
+instance bounds, matrices, anchors, local room geometry and cameras to the
+contract, and optionally produce the three inspection renders:
+
+```sh
+/Applications/Blender.app/Contents/MacOS/blender --background assets/seated-room-blockout/seated-room-study.blend --python-exit-code 1 --python assets/seated-room-blockout/verify_study.py -- --asset-root /Users/hamster1/projects/ojatea3d --output-dir assets/seated-room-blockout/evidence/my-phase-2-verification --render
+```
+
+The verifier never saves the opened file. It checks source hashes again and
+requires the saved links to resolve to the requested asset root. Numerical
+agreement is within 0.000001 for spatial/matrix values and 0.00001 degrees for
+vertical FOV, accommodating Blender's stored lens precision. Recorded evidence:
+[reopen report](evidence/phase-2-reopen/reopen-report.json),
+[seated inspection](evidence/phase-2-reopen/inspection-seated.png),
+[top inspection](evidence/phase-2-reopen/inspection-top.png), and
+[room inspection](evidence/phase-2-reopen/inspection-room.png).
+These 1200×750 inspections are separate from the Phase 3 native-size profiles.
+
+The static validator uses conservative evaluated XY bounds, rectangular
+reservations and a 2 mm maximum resting-base error. All polygons and anchor
+positions in the layout contract are world-space metres. Full caddy and kyūsu
+lid bounds are measured from their source lid subtrees. Blue outlines in the
+top inspection show the two lid reservations, green the scoop home and red the
+drainage channel. Guides remain separate and hidden from normal renders.
+Lid margins are 4 mm; scoop-home margin is 2 mm; channel exclusion expands by
+5 mm. These are study assumptions. Scoop-travel and vessel-movement envelopes
+are labelled unvalidated candidates and are excluded from contact claims.
+
+For Phase 2 manual verification, open the root `.blend` without saving changes:
+
+1. Confirm Metric units and scale 1. Inspect the six collections; expand the
+   linked instances and confirm that shell/scoop meshes are independently editable.
+2. Compare the table top (0.720 m) and service plane (0.756 m) with the contract;
+   inspect vessel bases for floating/sinking and unchanged source scale.
+3. Compare the seated and room inspections: kettle left/rear, kyūsu central,
+   cup right, caddy available near centre-left; warm wall/paper, dark timber and
+   a large diffuse window on the viewer's left/front. Confirm no framing member
+   blocks a required tea-ware silhouette.
+4. Compare the top inspection with Reservation guides: independent blue lid
+   rests, green scoop home and the red channel are separate from vessel bounds.
+   Check scoop base/grip/bowl/deposit anchors. Its 24 mm bowl width is below both
+   measured opening diameters (82 mm caddy, 72 mm kyūsu).
+5. Inspect the reopen report: passed static layout and save/reopen agreement,
+   seven objects, 22 unchanged pinned files and no missing resources. Report
+   any physical/static issue. Reach ergonomics, motion, final lighting and
+   responsive framing are still pending downstream work.
+
 ## Coordinate boundary and next work
 
 Source studies use metres and +Z up; table surface is 0.720 m and service surface
@@ -87,11 +161,11 @@ is 0.756 m above the floor. The app uses procedural +Y-up coordinates with tray
 surface Y=-0.561. The basis mapping `(x,y,z) → (x,z,-y)` establishes axes only;
 there is no calibrated scale/origin or valid runtime pose conversion.
 
-The foundation validates a versioned camera/layout skeleton with all seven
-required object IDs, explicit world matrices and both native-size profiles. Its
-tests use synthetic data, not an authored layout. Later phases add geometry,
-reservations, projection/overlay checks, editable `.blend`, exact-size previews
-and save/reopen evidence. Static support is not motion clearance. Production
+The contract now records all seven authored objects, explicit world matrices,
+evaluated bounds, anchors, support, room/window geometry, scoop sizing and
+reservations. Both physical perspective cameras remain provisional; Phase 3
+adds projection/overlay checks, exact-size previews and reproducible handoff
+evidence. Static support is not motion clearance. Production
 GLBs, application changes, final plants and calibrated animation remain outside
 this study.
 
