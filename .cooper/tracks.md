@@ -6,4 +6,8 @@
 
 ## Product tracks
 
-No product tracks have been registered yet. Existing feature branches and legacy plans are not automatically completed Cooper tracks.
+- [ ] **Track: Seated room blockout** — in progress; authoring foundation.
+  - Worktree: `.worktrees/seated-room-blockout`
+  - Link: [Seated room blockout](active/seated-room-blockout/index.md)
+
+Existing feature branches and legacy plans are not automatically completed Cooper tracks.
