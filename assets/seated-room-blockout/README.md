@@ -1,7 +1,7 @@
 # Seated room blockout
 
-Phase 1 foundation is implemented; synchronization, fresh Blender verification
-and manual phase verification are pending. No room
+Phase 1 foundation, fresh host-terminal Blender preflight and user manual
+verification have passed; remote checkpoint publication is pending. No room
 scene, scoop, final camera/layout contract or previews have been authored yet.
 The app and original furnishing files are unchanged.
 
@@ -60,9 +60,10 @@ python3 assets/seated-room-blockout/preflight.py --asset-root /Users/hamster1/pr
 
 Add `--blender /absolute/path/to/blender` on other installations. Blender must be
 allowed to launch a background process. The earlier recorded run succeeded;
-the 28 November resume attempt crashed during Blender startup with
-`Arch_ValidateAssumptions`, before producing an inventory. A fresh successful
-run is still required. No live UI is touched.
+the restricted-agent resume attempt crashed during Blender startup with
+`Arch_ValidateAssumptions`, before producing an inventory. The subsequent
+host-terminal run succeeded; its reports are retained in
+`evidence/manual-preflight/`. User manual verification passed. No live UI is touched.
 Existing output files, outputs outside this worktree, source overwrites, missing
 files, branch/commit drift and changed pinned inputs fail with exit status 2.
 

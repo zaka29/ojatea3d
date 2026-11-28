@@ -1,4 +1,4 @@
-# Phase 1 evidence — pending manual gate
+# Phase 1 evidence — manual verification passed; publication pending
 
 ## Authorization and source synchronization
 
@@ -102,7 +102,28 @@ origin/main has no definition/spec/skill differences from HEAD, but this is not
 a successful remote synchronization. Phase closure and downstream handoff remain
 blocked until those checks succeed and actual manual verification is recorded.
 
-## Outstanding phase exit
+## Phase exit history
+
+### Host-terminal retry succeeded; manual verification pending
+
+The user ran the requested fetch and fresh preflight in the normal host terminal
+and supplied successful output. Inspected `FETCH_HEAD` at
+`3045ae384e239ba8d41d537d3347496d6128960e` (the existing track base): no incoming
+workflow, living-spec or skill changes require reconciliation. The tech-stack
+difference against that revision is this track's own Python tooling change.
+
+Inspected the actual files in `evidence/manual-preflight/`. The report says
+`passed`, 22 input files checked, before/after source integrity passed, Blender
+5.2.3 LTS and no missing resources. The inventory passes current strengthened
+bounds/anchor validation. Fresh furnishing and app-reference file hashes match
+both current files and the original pinned manifest. This resolves the fresh
+source-preflight blocker through the successful host-terminal run; restricted
+agent execution itself has not been reconfigured.
+
+Manual inspection of reports and source-derived camera references still awaits
+the user's actual response. Successful CLI output is automated evidence, not
+manual checkpoint approval. Phase checkpoint and remote publication remain
+pending; Phase 2 has not started.
 
 ### Environment diagnosis on retry
 
@@ -122,7 +143,23 @@ Retry in a session permitting network access and the required macOS system
 query. Remote reconciliation and a fresh successful preflight remain pending;
 manual verification has not been requested as if those prerequisites passed.
 
-Manual verification has not been approved. Phase checkpoint, remote branch/notes
-sync and later implementation phases remain pending. There is no study `.blend`,
-layout contract, scoop or preview yet, and no artifact acceptance is claimed.
-Application tests/build were not run because application code is unchanged.
+## Actual manual verification and checkpoint
+
+After being asked to inspect the fresh preflight report, input manifest and
+camera references, the user explicitly replied: “Yes, inspected and passed”.
+Record this as Phase 1 manual verification passed. It approves those foundation
+checks; it does not approve a room/layout artifact or downstream handoff.
+
+Automated verification passed: 20 tests, statement-line coverage 100% of 114
+contract lines and 84% of 77 preflight lines, fresh host-terminal Blender
+preflight passed with 22 unchanged inputs and no missing resources, current
+inventory and source/app hash checks passed, documentation links and diff checks
+passed. Blender adapter coverage remains unmeasured. The host-terminal fetch
+and inspection of its fetched revision found no incoming workflow/spec/skill
+changes requiring reconciliation. No application changes were made, so
+application tests/build are not applicable to this checkpoint.
+
+Local checkpoint records the actual response and fresh preflight artifacts.
+Remote branch and notes publication still require network access. Phase 2 must
+wait for required phase synchronization. There is no study `.blend`, layout
+contract, scoop or preview yet, and no layout stabilization is claimed.
