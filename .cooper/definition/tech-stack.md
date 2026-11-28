@@ -29,6 +29,8 @@ Playwright starts Vite on port 4173 and uses one worker to avoid competing WebGL
 
 ## Quality target and current gaps
 
-New executable work follows Red/Green/Refactor and targets coverage greater than 80%. Coverage instrumentation and enforcement are not configured; test success is not a coverage measurement.
+Study authoring checks use Python's standard-library `unittest` and `trace` for focused tests and measured statement-line coverage. No third-party Python test or coverage package is required. Blender-dependent checks run separately in isolated background Blender; pure-Python coverage does not establish Blender API path coverage. See the [study authoring instructions](../../assets/seated-room-blockout/README.md) for reproducible commands and current evidence.
 
-There is no configured linter, formatter, CI workflow, or production deployment in the baseline. Type checking is part of the build. Python testing and lint tools are not configured. Add tooling through a planned track rather than claiming it already exists.
+New executable work follows Red/Green/Refactor and targets coverage greater than 80%. Application coverage instrumentation and enforcement are not configured; test success is not a coverage measurement. Study authoring coverage is measured separately as described above.
+
+There is no configured linter, formatter, CI workflow, or production deployment in the baseline. Type checking is part of the build. Python lint tooling is not configured; the study's standard-library test runner covers only its own authoring boundary. Add further tooling through a planned track rather than claiming it already exists.

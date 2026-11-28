@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "branch": "feat/room-furnishing-studies",
+  "commit": "bd66a700f2cfa20dc25d859081aeae13276a4974",
+  "resolver": "Pass --asset-root pointing to the pinned furnishing checkout; paths are relative to that root.",
+  "files": {
+    "assets/cup/README.md": {
+      "sha256": "02c4d1e9048b10db8d3813e589a2fc15f804837e0045a6e4a951293611c1085e",
+      "bytes": 5406
+    },
+    "assets/cup/asset-metadata.json": {
+      "sha256": "c4bac74ba2a18e7e0a28a6d25c00ad23e56c84e95800b31cceb44f2975234dd0",
+      "bytes": 1636
+    },
+    "assets/cup/cup-reference.blend": {
+      "sha256": "c3cd6216a25e8d5ec4f4ca23d023c80adb08387908b1fd3add740927b1a9587c",
+      "bytes": 10984638
+    },
+    "assets/kettle/README.md": {
+      "sha256": "50d5a68afca7b0ab55983a6a88ebe56f383274d3292e446b7c49bf3da1150fec",
+      "bytes": 7687
+    },
+    "assets/kettle/asset-metadata.json": {
+      "sha256": "400c034d2e8ba0f9c6060cc5715e27f20a8154eec3c4a51ce14b1523e30ee583",
+      "bytes": 4243
+    },
+    "assets/kettle/kettle-reference.blend": {
+      "sha256": "f8f38bd7391f84513d3cab20d1ca3fc49f302bba57d3c2d642afd1e66bf583a3",
+      "bytes": 14620832
+    },
+    "assets/kyusu/README.md": {
+      "sha256": "05a55de0fe478e23146309f9ca0239c9bd420a42bdc2e3d4f5baf3d3154d03a0",
+      "bytes": 5079
+    },
+    "assets/kyusu/asset-metadata.json": {
+      "sha256": "ca8ad65a9f246e53b8c67212f4057bb4d998561fbac431b9221f7544995542ae",
+      "bytes": 2527
+    },
+    "assets/kyusu/kyusu-reference.blend": {
+      "sha256": "60a26172336015139a13374f99177c79a48e730c7ea6ec087a552396defc72e4",
+      "bytes": 8637270
+    },
+    "assets/room-setting/README.md": {
+      "sha256": "9dcbf532507de833215cb164d59d988bbc28c1ada78cf5cc321aa71b943216d4",
+      "bytes": 2909
+    },
+    "assets/room-setting/assemble_setting.py": {
+      "sha256": "8f65a9837339d14e249c401ff238de6b6e17d46766eca819209a5bbe8f76333b",
+      "bytes": 9225
+    },
+    "assets/room-setting/setting-metadata.json": {
+      "sha256": "4feb3251ac488c9e1615fc68e883981df7c102b1d07560cb60f7097591afb590",
+      "bytes": 2903
+    },
+    "assets/table-tray/README.md": {
+      "sha256": "81970516098699849dcd79fbceeacfeaf955b2805036619e7d1aaa8aecf2b58c",
+      "bytes": 6419
+    },
+    "assets/table-tray/asset-metadata.json": {
+      "sha256": "c8c0bf4f1e72859d89cbb9e8e4a6c86855ebd8963cbebabb87515fa2c3eb40f5",
+      "bytes": 5550
+    },
+    "assets/table-tray/table-tray-reference.blend": {
+      "sha256": "3b3cfc9f8b2a71af7b85f4befa5617f37b5c8f535ec12e663a2fda610d56d373",
+      "bytes": 5564573
+    },
+    "assets/teabox/README.md": {
+      "sha256": "a6f9597c0a0c253a3c583caaa727fc480de5c62eda1e1285a98c4e91a62a4a32",
+      "bytes": 4781
+    },
+    "assets/teabox/asset-metadata.json": {
+      "sha256": "04dd6a0c9741b93cd25d9153209c4fbcb3c190ef1acc1ede7b57634ead7c3c66",
+      "bytes": 1920
+    },
+    "assets/teabox/teabox-reference.blend": {
+      "sha256": "97ba8650bf445ff2859525161d69c76af01ecde351fabbae8112e6a7c3612b68",
+      "bytes": 3145883
+    },
+    "docs/asset-brief.md": {
+      "sha256": "a55a77dc1003d976b6785a42098babf838f8be5a020b847f4c10701c5779d520",
+      "bytes": 11737
+    },
+    "plan.md": {
+      "sha256": "e4d35d3d72fb68acf47fbef7dabd38940c89025eda77e227a31d3612e0d6159b",
+      "bytes": 25656
+    },
+    "public/environment/README.md": {
+      "sha256": "3a99f4e44edff002c3f403f741d67ace17eb5819596e35ea9dd44e1c49fc07d9",
+      "bytes": 404
+    },
+    "public/environment/lebombo_1k.hdr": {
+      "sha256": "a02c9615adeba91a753c3e4737c3ce7a719273df822eeaa85d24982bd43c9ecb",
+      "bytes": 1476953
+    }
+  },
+  "appReference": {
+    "commit": "bdc915468215d098aa3dd653a10d77d2b58af013",
+    "files": {
+      "src/App.tsx": {
+        "sha256": "0491bf56dc3597727ee5cfdcc9b693127e6a5c553010fd2723ff0b293e68a60c",
+        "bytes": 33710
+      },
+      "src/sceneLayout.ts": {
+        "sha256": "ea2a6b8cdba5310c59fc8121462934b21dff07e843233fc4cf9f0ccbe1c56e20",
+        "bytes": 1450
+      }
+    }
+  },
+  "inputSpecSha256": "86dcfe70c5ceac3a88f6578c89601eba0f63333ca01b256ff57e3702135c693b",
+  "blenderVersion": "5.2.3 LTS"
+}

@@ -1,0 +1,1252 @@
+{
+  "status": "passed",
+  "scope": "source preflight only; no room or previews authored",
+  "sourceIntegrityBeforeAfter": "passed",
+  "sourceFilesChecked": 22,
+  "inventory": {
+    "blenderVersion": "5.2.3 LTS",
+    "background": true,
+    "assets": {
+      "table": {
+        "file": "assets/table-tray/table-tray-reference.blend",
+        "collection": "TABLE | Export asset",
+        "nodes": [
+          "table_anchor_base",
+          "table_anchor_surface",
+          "table_end_apron_-1",
+          "table_end_apron_1",
+          "table_leg_-1_-1",
+          "table_leg_-1_1",
+          "table_leg_1_-1",
+          "table_leg_1_1",
+          "table_long_apron_-1",
+          "table_long_apron_1",
+          "table_low_stretcher_-1",
+          "table_low_stretcher_1",
+          "table_root",
+          "table_top_plank_00",
+          "table_top_plank_01",
+          "table_top_plank_02",
+          "table_top_plank_03",
+          "table_top_plank_04"
+        ],
+        "anchors": {
+          "table_root": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": null,
+            "properties": {
+              "description": "Rustic aged plank table; leg structure inferred, not visible in references",
+              "units": "metres; Blender Z up / glTF Y up; base zero"
+            }
+          },
+          "table_anchor_base": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "table_root",
+            "properties": {}
+          },
+          "table_anchor_surface": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.7200000286102295
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "table_root",
+            "properties": {}
+          }
+        },
+        "bounds": {
+          "min": [
+            -0.800000011920929,
+            -0.42430001497268677,
+            0.0
+          ],
+          "max": [
+            0.800000011920929,
+            0.42430001497268677,
+            0.7199999690055847
+          ]
+        },
+        "meshCount": 15
+      },
+      "tray": {
+        "file": "assets/table-tray/table-tray-reference.blend",
+        "collection": "TRAY | Export asset",
+        "nodes": [
+          "tray_anchor_base",
+          "tray_anchor_channel",
+          "tray_anchor_pan_closed",
+          "tray_anchor_pan_open",
+          "tray_anchor_surface",
+          "tray_catch_pan",
+          "tray_catch_pan_front",
+          "tray_catch_pan_shell",
+          "tray_pale_inlay",
+          "tray_pan_guide_-0.376",
+          "tray_pan_guide_0.376",
+          "tray_root",
+          "tray_support_-0.398_-0.196",
+          "tray_support_-0.398_0.196",
+          "tray_support_0.398_-0.196",
+          "tray_support_0.398_0.196",
+          "tray_walnut_slab"
+        ],
+        "anchors": {
+          "tray_root": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": null,
+            "properties": {
+              "description": "Rounded walnut slab, pale longitudinal inlay, recessed drain channel and separate pull-out catch pan",
+              "units": "metres; Blender Z up / glTF Y up; base zero"
+            }
+          },
+          "tray_anchor_base": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "tray_root",
+            "properties": {}
+          },
+          "tray_anchor_surface": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.035999998450279236
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "tray_root",
+            "properties": {}
+          },
+          "tray_anchor_channel": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -0.10199999809265137
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.030500000342726707
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "tray_root",
+            "properties": {}
+          }
+        },
+        "bounds": {
+          "min": [
+            -0.41999998688697815,
+            -0.2199999988079071,
+            0.0
+          ],
+          "max": [
+            0.41999998688697815,
+            0.2199999988079071,
+            0.035999998450279236
+          ]
+        },
+        "meshCount": 10
+      },
+      "kettle": {
+        "file": "assets/kettle/kettle-reference.blend",
+        "collection": "KETTLE | Export asset",
+        "nodes": [
+          "kettle_anchor_base",
+          "kettle_anchor_grip",
+          "kettle_anchor_handle_pivot",
+          "kettle_anchor_lid_seat",
+          "kettle_anchor_liquid_surface",
+          "kettle_anchor_opening",
+          "kettle_anchor_pour_pivot",
+          "kettle_anchor_spout_tip",
+          "kettle_body",
+          "kettle_grip_rivet_0",
+          "kettle_grip_rivet_1",
+          "kettle_handle",
+          "kettle_handle_strap",
+          "kettle_hinge_bracket_left",
+          "kettle_hinge_bracket_right",
+          "kettle_hinge_cap_left",
+          "kettle_hinge_cap_right",
+          "kettle_hinge_pin_left",
+          "kettle_hinge_pin_right",
+          "kettle_lid",
+          "kettle_lid_disc",
+          "kettle_root",
+          "kettle_wood_grip_lower",
+          "kettle_wood_grip_upper",
+          "kettle_wood_knob"
+        ],
+        "anchors": {
+          "kettle_root": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": null,
+            "properties": {
+              "description": "Reference-inspired Japanese kettle; charcoal finish over stainless steel, wood grip/knob",
+              "units": "metres; Blender Z up, GLB Y up; spout +X; base zero",
+              "integration_status": "Standalone study; application calibration pending"
+            }
+          },
+          "kettle_lid": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.10599999874830246
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kettle_root",
+            "properties": {}
+          },
+          "kettle_handle": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.10400000214576721
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kettle_root",
+            "properties": {
+              "hinge_axis_blender": "local X; upright rest pose; no animation baked"
+            }
+          },
+          "kettle_anchor_base": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kettle_root",
+            "properties": {}
+          },
+          "kettle_anchor_opening": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.10700000077486038
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kettle_root",
+            "properties": {
+              "radius_m": 0.0485
+            }
+          },
+          "kettle_anchor_spout_tip": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.14101313054561615
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -1.745121549866905e-18
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.10238957405090332
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kettle_root",
+            "properties": {}
+          },
+          "kettle_anchor_handle_pivot": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.10400000214576721
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kettle_root",
+            "properties": {}
+          }
+        },
+        "bounds": {
+          "min": [
+            -0.08449999988079071,
+            -0.07994291186332703,
+            0.0
+          ],
+          "max": [
+            0.14100798964500427,
+            0.07994291186332703,
+            0.17749999463558197
+          ]
+        },
+        "meshCount": 14
+      },
+      "caddy": {
+        "file": "assets/teabox/teabox-reference.blend",
+        "collection": "TEABOX | Export asset",
+        "nodes": [
+          "teabox_anchor_base",
+          "teabox_anchor_grip",
+          "teabox_anchor_lid_seat",
+          "teabox_anchor_opening",
+          "teabox_anchor_scoop_entry",
+          "teabox_body",
+          "teabox_lid",
+          "teabox_lid_disc",
+          "teabox_lid_insert",
+          "teabox_lid_loop",
+          "teabox_lid_seal",
+          "teabox_root"
+        ],
+        "anchors": {
+          "teabox_root": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": null,
+            "properties": {
+              "description": "Charcoal cylindrical tea caddy, removable loop-grip lid; reference interpretation",
+              "units": "metres; Blender Z up, GLB Y up; base at zero",
+              "integration_status": "Standalone study; application calibration pending"
+            }
+          },
+          "teabox_lid": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.10042708367109299
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "teabox_root",
+            "properties": {}
+          },
+          "teabox_anchor_base": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "teabox_root",
+            "properties": {}
+          },
+          "teabox_anchor_opening": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.09992708265781403
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "teabox_root",
+            "properties": {
+              "radius_m": 0.041
+            }
+          },
+          "teabox_anchor_scoop_entry": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.1119270846247673
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "teabox_root",
+            "properties": {
+              "clearance_radius_m": 0.038
+            }
+          }
+        },
+        "bounds": {
+          "min": [
+            -0.04520000144839287,
+            -0.045231640338897705,
+            -7.29166713426821e-05
+          ],
+          "max": [
+            0.04520000144839287,
+            0.04516835883259773,
+            0.1256270855665207
+          ]
+        },
+        "meshCount": 5
+      },
+      "kyusu": {
+        "file": "assets/kyusu/kyusu-reference.blend",
+        "collection": "KYUSU | Export asset",
+        "nodes": [
+          "anchor_base",
+          "anchor_grip",
+          "anchor_lid_seat",
+          "anchor_liquid_surface",
+          "anchor_opening",
+          "anchor_pour_pivot",
+          "anchor_spout_tip",
+          "kyusu_body",
+          "kyusu_handle_cord",
+          "kyusu_lid",
+          "kyusu_lid_disc",
+          "kyusu_lid_knob",
+          "kyusu_lid_throwing_ring_00",
+          "kyusu_lid_throwing_ring_01",
+          "kyusu_lid_throwing_ring_02",
+          "kyusu_lid_throwing_ring_03",
+          "kyusu_lid_throwing_ring_04",
+          "kyusu_root",
+          "kyusu_side_handle"
+        ],
+        "anchors": {
+          "kyusu_root": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": null,
+            "properties": {
+              "description": "Reference-inspired rustic clay kyusu; inferred scale, not a scan",
+              "blender_axes": "Z up; spout +X; handle -Y; base Z=0",
+              "gltf_axes": "Y up; spout +X; handle +Z; base Y=0",
+              "integration_status": "Standalone asset; application calibration still required"
+            }
+          },
+          "kyusu_lid": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.07850000262260437
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kyusu_root",
+            "properties": {}
+          },
+          "anchor_base": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kyusu_root",
+            "properties": {}
+          },
+          "anchor_opening": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.07900000363588333
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kyusu_root",
+            "properties": {
+              "radius_m": 0.036
+            }
+          },
+          "anchor_spout_tip": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.1047406941652298
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.07484913617372513
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kyusu_root",
+            "properties": {}
+          },
+          "anchor_grip": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                -0.0897720605134964
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.05081264674663544
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kyusu_root",
+            "properties": {}
+          },
+          "anchor_lid_seat": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.07850000262260437
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "kyusu_root",
+            "properties": {}
+          }
+        },
+        "bounds": {
+          "min": [
+            -0.06743967533111572,
+            -0.12750747799873352,
+            8.33333469927311e-05
+          ],
+          "max": [
+            0.10913729667663574,
+            0.06738961488008499,
+            0.09349998831748962
+          ]
+        },
+        "meshCount": 10
+      },
+      "cup": {
+        "file": "assets/cup/cup-reference.blend",
+        "collection": "CUP | Export asset",
+        "nodes": [
+          "cup_anchor_base",
+          "cup_anchor_grip",
+          "cup_anchor_liquid_surface",
+          "cup_anchor_opening",
+          "cup_anchor_sip_edge",
+          "cup_body",
+          "cup_root"
+        ],
+        "anchors": {
+          "cup_root": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": null,
+            "properties": {
+              "description": "Rounded oatmeal glazed ceramic cup; 60 mm tall, approximately 180 ml brim capacity",
+              "units": "metres; Blender Z up, GLB Y up; base at zero",
+              "integration_status": "Standalone study; requires app calibration"
+            }
+          },
+          "cup_anchor_base": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "cup_root",
+            "properties": {}
+          },
+          "cup_anchor_opening": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.05972916632890701
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "cup_root",
+            "properties": {
+              "radius_m": 0.032885102908859314
+            }
+          },
+          "cup_anchor_sip_edge": {
+            "matrix": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0328851044178009
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0596291683614254
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "parent": "cup_root",
+            "properties": {}
+          }
+        },
+        "bounds": {
+          "min": [
+            -0.03927447646856308,
+            -0.039320558309555054,
+            -7.083333184709772e-05
+          ],
+          "max": [
+            0.0392739437520504,
+            0.03922785818576813,
+            0.05992916598916054
+          ]
+        },
+        "meshCount": 1
+      }
+    },
+    "images": [
+      {
+        "name": "kettle_wood_basecolor.003",
+        "packed": true,
+        "path": "//textures/kettle_wood_basecolor.png",
+        "resolved": true
+      },
+      {
+        "name": "kettle_wood_normal.003",
+        "packed": true,
+        "path": "//textures/kettle_wood_normal.png",
+        "resolved": true
+      },
+      {
+        "name": "clay_basecolor.001",
+        "packed": true,
+        "path": "//textures/clay_basecolor.png",
+        "resolved": true
+      },
+      {
+        "name": "clay_normal",
+        "packed": true,
+        "path": "//textures/clay_normal.png",
+        "resolved": true
+      },
+      {
+        "name": "table_aged_oak_basecolor",
+        "packed": true,
+        "path": "//textures/table_aged_oak_basecolor.png",
+        "resolved": true
+      },
+      {
+        "name": "table_aged_oak_normal",
+        "packed": true,
+        "path": "//textures/table_aged_oak_normal.png",
+        "resolved": true
+      },
+      {
+        "name": "tray_walnut_basecolor",
+        "packed": true,
+        "path": "//textures/tray_walnut_basecolor.png",
+        "resolved": true
+      },
+      {
+        "name": "tray_walnut_normal",
+        "packed": true,
+        "path": "//textures/tray_walnut_normal.png",
+        "resolved": true
+      },
+      {
+        "name": "teabox_charcoal_basecolor.001",
+        "packed": true,
+        "path": "//textures/teabox_charcoal_basecolor.png",
+        "resolved": true
+      },
+      {
+        "name": "teabox_charcoal_normal.001",
+        "packed": true,
+        "path": "//textures/teabox_charcoal_normal.png",
+        "resolved": true
+      },
+      {
+        "name": "cup_oatmeal_basecolor",
+        "packed": true,
+        "path": "//textures/cup_oatmeal_basecolor.png",
+        "resolved": true
+      },
+      {
+        "name": "cup_oatmeal_normal",
+        "packed": true,
+        "path": "//textures/cup_oatmeal_normal.png",
+        "resolved": true
+      }
+    ],
+    "missingResources": []
+  },
+  "knownLimits": [
+    "No runtime calibration",
+    "No motion-clearance or lighting acceptance",
+    "No authored layout or preview yet",
+    "Blender adapter coverage is not measured by pure-Python tests"
+  ]
+}
