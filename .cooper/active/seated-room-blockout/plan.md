@@ -7,20 +7,22 @@ Implementation order: this layout study → `ritual-pose-clearance` → `room-li
 ## Phase 1: Input contract and reproducible authoring foundation
 
 - [x] Confirm implementation authorization and refresh the workflow, living scene-geometry/presentation specs and source section **Resolve the seated room composition and lighting** from the furnishing branch. Reconcile drift before code. User: “start implementation”; fetched origin/main with no definition/spec/skill drift; furnishing reference remains unchanged.
-- [~] Pin read-only asset inputs and the baseline camera.
-  - [ ] Record source commit/file hashes, collection/anchor maps, resource resolver, physical dimensions and source preservation checks.
-  - [ ] Capture initialized and settled app desktop/portrait camera intent as a reference only; document why runtime coordinates cannot be copied into metres.
-- [ ] Build the contract/preflight validator with strict TDD.
-  - [ ] Red: fail focused tests for missing assets/required objects, incorrect height or units, invalid/nonfinite matrices, ambiguous frames, malformed camera/profile data and unsafe output overwrite. Record expected failures.
-  - [ ] Green: implement minimum schema, input resolver, manifest and isolated-process authoring guard; report actionable failures without altering sources.
-  - [ ] Refactor: simplify frame/transform handling, rerun tests and measure coverage of new executable logic, targeting >80%.
-  - [ ] Establish minimal Python unit/coverage tooling, updating the stack definition before adopting dependencies. Baseline has no Python test setup or coverage instrumentation; do not report a percentage until measured. Keep Blender-only integration checks distinct.
-- [ ] Phase 1 verification and checkpoint.
+- [x] Pin read-only asset inputs and the baseline camera. (`b2bc037`)
+  - [x] Record source commit/file hashes, collection/anchor maps, resource resolver, physical dimensions and source preservation checks. Recorded inventory retained; all pinned source/app hashes rechecked on 28 November. Fresh Blender rerun remains pending below.
+  - [x] Capture initialized and settled app desktop/portrait camera intent as a reference only; document why runtime coordinates cannot be copied into metres. Source-derived reference checked against CameraRig; no physical-camera or browser-capture claim.
+- [x] Build the contract/preflight validator with strict TDD. (`b2bc037`)
+  - [x] Red: fail focused tests for missing assets/required objects, incorrect height or units, invalid/nonfinite matrices, ambiguous frames, malformed camera/profile data and unsafe output overwrite. Record expected failures. Prior evidence preserved; resume observed seven failing inventory-bounds/anchor-transform subcases.
+  - [x] Green: implement minimum schema, input resolver, manifest and isolated-process authoring guard; report actionable failures without altering sources. Resume closes evaluated-bounds and required-anchor serialization gap.
+  - [x] Refactor: simplify frame/transform handling, rerun tests and measure coverage of new executable logic, targeting >80%. 20 tests pass; shared matrix/finite checks; trace: contract 100% of 114 lines, preflight 84% of 77 lines. Blender adapter unmeasured.
+  - [x] Establish minimal Python unit/coverage tooling, updating the stack definition before adopting dependencies. Standard-library unittest/trace; preserved prior stack change. No new dependencies. Blender-only integration remains separate.
+- [~] Phase 1 verification and checkpoint.
   - [ ] Run `git fetch origin main`; inspect workflow and living-spec changes and integrate relevant updates before continuing.
   - [ ] Run focused automated tests, measured coverage, input hash/resource checks, documentation link/content checks and `git diff --check`; fix failures and report tooling gaps honestly.
   - [ ] Manually inspect preflight reports and baseline camera references. Present exact verification steps and expected outcomes using the interactive question tool; await the user's actual functional-phase response and record it without inferring approval.
   - [ ] Commit task/checkpoint work; attach actual changed paths, Red/Green/Refactor outcomes, automated/manual evidence and unresolved gaps using Git Notes; record real commit hashes in this plan.
   - [ ] Push `git push origin seated-room-blockout`. Check remote notes with `git ls-remote --exit-code origin refs/notes/commits`; only exit 2 means absent. If present, fetch `+refs/notes/commits:refs/notes/cooper-remote` and run `git notes --ref=commits merge refs/notes/cooper-remote`; resolve conflicts. Push `git push origin refs/notes/commits` without force; fetch/merge/retry races. Resolve other remote errors rather than assuming absence.
+
+Resume evidence: [Phase 1 execution record](../../../assets/seated-room-blockout/evidence/phase-1.md), task commit `b2bc037` with Git Note. Current blockers: fresh `git fetch origin main` failed (`Could not resolve host: github.com`); background Blender preflight exited 2 after `Arch_ValidateAssumptions` startup crash and wrote no new inventory. Cached upstream comparison is not synchronization. Automated tests, measured coverage, pinned hash/inventory checks, documentation links and diff checks pass. Manual response and phase checkpoint are not recorded; no stabilized layout handoff is available.
 
 ## Phase 2: Room, scoop and static layout
 
