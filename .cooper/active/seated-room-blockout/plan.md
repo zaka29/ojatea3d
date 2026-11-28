@@ -1,6 +1,6 @@
 # Seated room blockout implementation plan
 
-Implementation authorized by the user on 22 November 2026. Phase 1 automated and manual verification passed; checkpoint publication is pending. No room/layout artifact approval is recorded.
+Implementation authorized by the user on 22 November 2026. Phase 1 automated and manual verification passed; branch and Git Notes published on 28 November 2026. No room/layout artifact approval is recorded.
 
 Implementation order: this layout study → `ritual-pose-clearance` → `room-lighting-review`. Parallel planning does not relax these dependencies. References and proposed output paths are specified in [design.md](design.md); requirements are in the [scene-geometry delta](spec-deltas/scene-geometry/spec.md).
 
@@ -15,23 +15,23 @@ Implementation order: this layout study → `ritual-pose-clearance` → `room-li
   - [x] Green: implement minimum schema, input resolver, manifest and isolated-process authoring guard; report actionable failures without altering sources. Resume closes evaluated-bounds and required-anchor serialization gap.
   - [x] Refactor: simplify frame/transform handling, rerun tests and measure coverage of new executable logic, targeting >80%. 20 tests pass; shared matrix/finite checks; trace: contract 100% of 114 lines, preflight 84% of 77 lines. Blender adapter unmeasured.
   - [x] Establish minimal Python unit/coverage tooling, updating the stack definition before adopting dependencies. Standard-library unittest/trace; preserved prior stack change. No new dependencies. Blender-only integration remains separate.
-- [~] Phase 1 verification and checkpoint.
+- [x] Phase 1 verification and checkpoint.
   - [x] Run `git fetch origin main`; inspect workflow and living-spec changes and integrate relevant updates before continuing. User's host-terminal fetch succeeded; FETCH_HEAD is `3045ae3` (track base). No incoming workflow/spec/skill changes; retain this track's stack update.
   - [x] Run focused automated tests, measured coverage, input hash/resource checks, documentation link/content checks and `git diff --check`; fix failures and report tooling gaps honestly. 20 tests pass; contract 100%, preflight 84% statement-line coverage. Blender API coverage remains unmeasured; fresh host-terminal source preflight passed.
   - [x] Manually inspect preflight reports and baseline camera references. Presented exact steps through interactive question tool; actual user response: “Yes, inspected and passed”. Foundation verification only; no room/layout approval inferred.
   - [x] Commit task/checkpoint work; attach actual changed paths, Red/Green/Refactor outcomes, automated/manual evidence and unresolved gaps using Git Notes; record real commit hashes in this plan. Task `b2bc037`; [checkpoint: 06e96a3]. Actual manual response, automated results and remaining publication/coverage limits recorded in Git Notes.
-  - [ ] Push `git push origin seated-room-blockout`. Check remote notes with `git ls-remote --exit-code origin refs/notes/commits`; only exit 2 means absent. If present, fetch `+refs/notes/commits:refs/notes/cooper-remote` and run `git notes --ref=commits merge refs/notes/cooper-remote`; resolve conflicts. Push `git push origin refs/notes/commits` without force; fetch/merge/retry races. Resolve other remote errors rather than assuming absence.
+  - [x] Push `git push origin seated-room-blockout`. Remote notes existed; fetched `+refs/notes/commits:refs/notes/cooper-remote`, merged (already up to date), and pushed without force. Verified remote branch `f7bd945` and notes `09c7699`. Fetched origin/main; no upstream definition/spec/skill drift.
 
 Resume evidence: [Phase 1 execution record](../../../assets/seated-room-blockout/evidence/phase-1.md), task commit `b2bc037` with Git Note. Restricted-agent fetch and Blender startup failures were resolved for verification through a successful host-terminal fetch and fresh preflight in `assets/seated-room-blockout/evidence/manual-preflight/`. Inspected actual reports and fetched revision: no incoming rule/spec drift, 22 unchanged files, Blender 5.2.3 LTS, no missing resources. User explicitly confirmed “Yes, inspected and passed”. Local checkpoint and required remote publication are tracked above; no stabilized layout handoff is available.
 
 ## Phase 2: Room, scoop and static layout
 
-- [ ] Author the physical-scale editable scene from linked furnishing collections in an isolated background Blender process.
+- [~] Author the physical-scale editable scene from linked furnishing collections in an isolated background Blender process.
   - [ ] Preserve vessel/table/tray sources and dimensions; set room floor/origin, nominal table/service heights and named independent collections.
   - [ ] Block warm plaster/paper walls, dark timber and an upper-left/front diffuse window; use provisional key/fill/contact shadows and record provisional HDR/settings.
   - [ ] Add a simple dimensioned scoop, measured against the caddy and kyūsu openings; record base/grip/bowl reference points.
   - [ ] Retain kettle left/rear, kyūsu central, cup right, reachable caddy; reserve scoop home/travel candidate and two independent lid-rest footprints, with declared margins and drainage keep-out.
-- [ ] Implement meaningful layout validation with strict TDD.
+- [~] Implement meaningful layout validation with strict TDD.
   - [ ] Red: fail fixtures with floating/sunken bases, resized source instances, overlapping lid rests, contact inside drainage keep-out and missing semantic mapping; observe expected failures.
   - [ ] Green: implement evaluated support/bounds and reservation checks; serialize authoritative transforms, dimensions and margins to the contract.
   - [ ] Refactor: consolidate geometry/frame conversions, rerun regression checks and measure >80% coverage for executable logic; separately record Blender-dependent gaps.
