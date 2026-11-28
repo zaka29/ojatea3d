@@ -104,6 +104,24 @@ blocked until those checks succeed and actual manual verification is recorded.
 
 ## Outstanding phase exit
 
+### Environment diagnosis on retry
+
+On the subsequent authorized retry, `git fetch origin main` and
+`git ls-remote --exit-code origin refs/notes/commits` again failed with
+`Could not resolve host: github.com`. `/usr/sbin/scutil --dns` reported
+`No DNS configuration available`; the host lookup returned no result.
+
+`/usr/sbin/sysctl hw.cachelinesize` failed with `Operation not permitted`.
+Launching Blender with only `--background --factory-startup --python-expr`
+and a version-print expression reproduced the same USD
+`Arch_ValidateAssumptions` crash (exit 139), before any study script or source
+file was loaded. This supports an execution-environment restriction as the
+cause rather than study input corruption. No source, Blender installation,
+system DNS configuration or safety guard was changed to work around it.
+Retry in a session permitting network access and the required macOS system
+query. Remote reconciliation and a fresh successful preflight remain pending;
+manual verification has not been requested as if those prerequisites passed.
+
 Manual verification has not been approved. Phase checkpoint, remote branch/notes
 sync and later implementation phases remain pending. There is no study `.blend`,
 layout contract, scoop or preview yet, and no artifact acceptance is claimed.
