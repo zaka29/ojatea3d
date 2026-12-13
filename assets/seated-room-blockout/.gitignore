@@ -9,3 +9,5 @@ revisions/layout-2-review/foundation/
 evidence/phase-3-fresh-build/
 revisions/layout-3-review/foundation/
 evidence/phase-3-revision-3-fresh-build/
+# Keep the review summary/script; raw per-case reports are reproducible locally.
+evidence/cooper-review-f9cf7e4/probe-output/*/

@@ -9,6 +9,12 @@ The physical layout, source scale, furnishing/scoop geometry and reservations
 are unchanged. Only the cameras and declared table framing policy changed from
 revision 2. The approved Phase 2 artifacts are also preserved.
 
+Code/spec review has requested verifier fixes; see the
+[review report](../../../../.cooper/active/seated-room-blockout/review.md).
+The visual baseline is retained, but render visibility, saved lighting-state
+verification and redundant camera metadata validation need remediation before
+track finalization. The accepted scene/contract bytes remain unchanged.
+
 ## Review images
 
 - [Desktop 1440×900, clean](previews/desktop-1440x900-clean.png) and [annotated](previews/desktop-1440x900.png)

@@ -1,0 +1,27 @@
+{
+  "reviewedHead": "f9cf7e4",
+  "blenderVersion": "5.2.3 LTS",
+  "probeMethod": "isolated in-memory changes; original study never saved",
+  "originalStudyUnchanged": true,
+  "studySha256": "1926f40c579fa9374454fb362063ccb05531e642bc84c536ef9761aecc66fbc4",
+  "results": [
+    {
+      "case": "baseline",
+      "expected": "passed",
+      "actual": "passed",
+      "detail": null
+    },
+    {
+      "case": "hidden-cup",
+      "expected": "rejected",
+      "actual": "passed",
+      "detail": null
+    },
+    {
+      "case": "changed-lighting",
+      "expected": "rejected",
+      "actual": "passed",
+      "detail": null
+    }
+  ]
+}

@@ -68,5 +68,5 @@ Resume evidence: [Phase 1 execution record](../../../assets/seated-room-blockout
 
 ## Subsequent review and finalization
 
-- [ ] Review implementation against standalone deltas and evidence using cooper-review. Do not mark complete while required evidence/tooling gaps remain.
+- [~] Review implementation against standalone deltas and evidence using cooper-review. [Review report](review.md) against `f9cf7e4`: changes requested. Existing 44 tests pass; isolated Blender probes expose false passes for hidden cup and changed lighting; camera metadata probe accepts contradictory sensor/target fields. Remediation pending; no finalization or passing PR approval. Accepted visual composition and artifact bytes preserved.
 - [ ] In separately authorized finalization, promote approved deltas into living specs, archive completed artifacts, update only the relevant registry entry and follow workflow review/merge/teardown. These actions are outside this draft-only request.
