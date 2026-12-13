@@ -18,7 +18,7 @@
 +
 +GIVEN the static composition includes the table, tray, kettle, kyūsu, cup, caddy and scoop
 +WHEN its 1440×900 desktop and 390×844 portrait previews are generated
-+THEN every required object remains visible without clipping or essential silhouette occlusion, and annotated entry-copy, lower guidance/progress and control reservations remain clear of the required silhouettes.
++THEN the tray, kettle, kyūsu, cup, caddy and scoop remain visible without clipping or essential silhouette occlusion, annotated entry-copy, lower guidance/progress and control reservations remain clear of those silhouettes, and the physical table remains visible as supporting context while its outer edges and legs may crop for a close seated composition.
 +
 +GIVEN desktop and portrait study profiles are saved
 +WHEN another author regenerates their previews from the recorded inputs

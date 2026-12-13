@@ -10,6 +10,13 @@ Use linked instances of the existing table, tray, kettle, teabox, kyūsu and cup
 
 ## Coordinate contract
 
+Phase 3 visual review correction: the user found the full-table view too far
+from the service. Frame the tea service from a closer seated camera. The table
+is supporting context: its outer edges/legs may crop, while the full tray and
+all tea ware retain positive margins and clear UI reservations. Record the
+exception explicitly; never apply it to vessels, tray or scoop. Preserve the
+original revision 2 candidate for comparison and issue a new layout revision.
+
 The study is right-handed, metres, Blender +Z up. Origin is the floor beneath the table centre. +X is seated viewer right, +Y is away from the seated viewer toward the rear of the table, and +Z is up. The viewer starts on negative Y looking toward the tabletop. Record any source orientation corrections as instance matrices; do not silently rotate source meshes.
 
 The table surface is Z=0.720 m and the tray service surface is Z=0.756 m. Initial tray translation is (0, -0.025, 0.720). Use evaluated contact bounds/anchors and a 0.002 m maximum resting-base error. Treat source floating point precision as equivalent to these nominal heights, not grounds for rescaling. Channel geometry and keep-out polygons must be extracted/documented before assigning new contact footprints.

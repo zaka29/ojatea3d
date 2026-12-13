@@ -45,6 +45,8 @@ Resume evidence: [Phase 1 execution record](../../../assets/seated-room-blockout
 
 ## Phase 3: Responsive previews and downstream contract
 
+- [~] Address manual review feedback: “seated feel is a bit too far from the table”. Revision 2 is not approved. Prepare closer service framing as revision 3, allowing explicitly declared table-context cropping while retaining full tray/vessel/scoop margins and unchanged physical layout. Refresh tests, native previews, rebuild/reopen evidence and handoff before requesting review again.
+
 - [x] Solve physical seated desktop and portrait perspective cameras from app framing intent; record eye height, lens, orientation and near/far planes. (`e40a9af`) Shared layout, no overrides/resizing. Both eyes 1.23 m; distances 2.475/4.750 m; FOV about 43°/48°; lenses 30.4638/26.9524 mm with vertical 24 mm sensor. Near/far 0.01/30 m. Runtime remains uncalibrated.
 - [x] Implement projection and preview reproducibility with strict TDD. (`e40a9af`)
   - [x] Red: fail fixtures for clipped portrait cup/kettle, overlay/object collision, missing profile, wrong PNG dimensions, camera/metadata disagreement and nonreproducible transform serialization. Observed responsive no-op failures/errors, raster and annotation failures before implementation, plus physical-digest drift failure; retained focused negative fixtures.
