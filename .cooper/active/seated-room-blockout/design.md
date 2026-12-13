@@ -70,6 +70,13 @@ Store all camera and profile data needed to rerender without manual viewport adj
 
 ## Verification and exchange
 
+Review remediation records render-relevant visibility, provisional lights,
+world nodes/HDR and local materials in a separate verification-state manifest
+bound to the study and contract hashes. Creating this record does not change
+the accepted physical layout, camera or scene bytes. Verification requires the
+record and rejects actual-state drift; fresh builds generate their own record.
+Redundant target, sensor fit/height, lens and matrix data must agree.
+
 Automated checks cover schema/finite transforms, unit scale, surface heights, required IDs, support tolerance, source integrity, independent nonoverlapping contact footprints, channel exclusion, camera projection and clipping, overlay intersections, missing linked resources, exact preview sizes and metadata round-trip agreement. Negative fixtures must reject an absent cup, bad service height, intersecting lid rests, clipped portrait object, invalid frame, missing source and overlay collision. Bounds checks are conservative; visually inspect both native previews for occlusion, recognizability, seated feel and window/UI placement.
 
 Save/reopen the `.blend` in a fresh background process using the documented resolver and compare evaluated transforms, camera matrices, resources and preview settings to the contract. Repeat the rebuild from pinned inputs into a fresh output directory. Compare contract values with documented numeric tolerances; do not require bit-identical render pixels across machines. No GLB is needed. Record export checks as not applicable to this study; any later review-only interchange export must exclude cameras/lights/guides, preserve independent roots/units/anchors and pass a fresh-import bounds/resource check. Production exports remain excluded.

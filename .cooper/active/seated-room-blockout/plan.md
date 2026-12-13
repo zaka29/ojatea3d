@@ -68,5 +68,7 @@ Resume evidence: [Phase 1 execution record](../../../assets/seated-room-blockout
 
 ## Subsequent review and finalization
 
+- [~] Remediate all three Cooper review findings at the user's request. Preserve accepted revision 3 scene/contract/previews. Add negative Blender regressions for render visibility and lighting/world drift, validate redundant camera fields with pure tests, and bind a separate verification-state record to the accepted scene/contract hashes. These enforce existing Spec Delta reproducibility/visibility requirements; no physical layout or camera change is intended. Rerun review and publish actual evidence.
+
 - [~] Review implementation against standalone deltas and evidence using cooper-review. [Review report](review.md) against `f9cf7e4`: changes requested. Existing 44 tests pass; isolated Blender probes expose false passes for hidden cup and changed lighting; camera metadata probe accepts contradictory sensor/target fields. Remediation pending; no finalization or passing PR approval. Accepted visual composition and artifact bytes preserved.
 - [ ] In separately authorized finalization, promote approved deltas into living specs, archive completed artifacts, update only the relevant registry entry and follow workflow review/merge/teardown. These actions are outside this draft-only request.
