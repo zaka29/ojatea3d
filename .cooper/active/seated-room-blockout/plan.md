@@ -45,8 +45,8 @@ Resume evidence: [Phase 1 execution record](../../../assets/seated-room-blockout
 
 ## Phase 3: Responsive previews and downstream contract
 
-- [ ] Solve physical seated desktop and portrait perspective cameras from app framing intent; record eye height, lens, orientation and near/far planes. Prefer one shared layout; document any portrait instance overrides without rescaling assets.
-- [ ] Implement projection and preview reproducibility with strict TDD.
+- [~] Solve physical seated desktop and portrait perspective cameras from app framing intent; record eye height, lens, orientation and near/far planes. Prefer one shared layout; document any portrait instance overrides without rescaling assets.
+- [~] Implement projection and preview reproducibility with strict TDD.
   - [ ] Red: fail fixtures for clipped portrait cup/kettle, overlay/object collision, missing profile, wrong PNG dimensions, camera/metadata disagreement and nonreproducible transform serialization. Record expected failures.
   - [ ] Green: implement per-profile projection/margin checks, overlay rectangles/annotation generation and exact-dimension render output.
   - [ ] Refactor: remove duplicated camera/overlay sources, rerun tests and measure >80% executable coverage; document integration exclusions and any blocker.
