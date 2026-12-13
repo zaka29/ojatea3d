@@ -95,11 +95,22 @@ Contract SHA-256:
 The report also records these digests. The report's source-integrity outcome
 applies to the pinned inputs checked during verification.
 
-## Remaining gate and boundaries
+## Manual verification and checkpoint approval
 
 Exact Phase 2 manual steps are in the [README](../README.md), heading
-**Phase 2 authoring and saved-file verification**. User manual verification is
-pending. A checkpoint requires that response. Phase 3 owns final desktop and
+**Phase 2 authoring and saved-file verification**. On 13 December 2026, the user
+responded: “manual check passed. check point Phase 2”. Phase 2 physical/static
+manual verification is approved. Before checkpointing, origin/main was fetched;
+no incoming workflow/spec/skill drift was found. All 29 tests passed again;
+measured statement-line coverage remained contract 100%/114, preflight 84%/77,
+validation 100%/126. All 22 pinned source hashes were rechecked and unchanged.
+Study and contract digests still match the recorded fresh-reopen report. The
+earlier Blender results are retained; no fresh Blender run is claimed for this
+documentation/checkpoint update. The original contract and reopen report retain
+their authoring-time pending approval fields and digests; this record and the
+aggregate validation report record the subsequent user response.
+
+Phase 3 owns final desktop and
 portrait framing, native-size annotated previews, projection/overlay checks and
 the stabilized revision/digest handoff. No runtime calibration, continuous-motion
 clearance, reach ergonomics, final lighting acceptance or downstream-ready

@@ -13,12 +13,15 @@
     "unmeasuredBlenderAdapters": ["inspect_sources.py", "build_study.py", "verify_study.py"],
     "reopenReport": "evidence/phase-2-reopen/reopen-report.json",
     "agentVisualInspection": "Seated, top and room inspections reviewed; distinct lid rests, supported vessels, readable silhouettes and editable room/scoop observed.",
-    "userManualVerification": "pending"
+    "userManualVerification": "approved-phase-2-physical-static",
+    "userResponse": "manual check passed. check point Phase 2",
+    "approvalDate": "2026-12-13",
+    "checkpointRecheck": "29 tests passed; coverage contract 100%, preflight 84%, validation 100%; 22 pinned source hashes unchanged; study and contract digests match recorded fresh-reopen evidence. Upstream workflow/spec/skill drift: none."
   },
   "knownLimits": {
     "exportChecks": "not-applicable; no GLB",
     "motionClearance": "not-validated",
     "responsiveFraming": "Phase 3 pending",
-    "manualApproval": "pending"
+    "manualApproval": "Phase 2 physical/static checks approved; Phase 3 stabilization and downstream acceptance pending"
   }
 }

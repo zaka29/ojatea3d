@@ -3,9 +3,14 @@
 Phase 1 foundation and user manual verification passed; its checkpoint and Git
 Notes are published. Phase 2 now supplies an editable linked room, scoop and
 static layout contract, with passing save/reopen checks and inspection renders.
-Phase 2 user verification is pending. The app and original furnishing files are
+Phase 2 user verification passed on 13 December 2026. The app and original furnishing files are
 unchanged. Responsive preview acceptance and the downstream handoff remain in
 Phase 3.
+
+The user confirmed “manual check passed. check point Phase 2”. This approval
+covers the Phase 2 physical/static checks. The contract and fresh-reopen report
+retain their original authoring-time status and digests; current approval is
+recorded in the Phase 2 execution evidence and aggregate validation report.
 
 ## Prerequisites and inputs
 
