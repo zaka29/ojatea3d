@@ -1,0 +1,15 @@
+Phase 3 Checkpoint Verification
+
+Automated Tests: PASSED
+Command (from assets/seated-room-blockout): CI=true python3 -m trace --count --summary --missing --coverdir evidence/coverage --ignore-dir /Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10 --module unittest discover -s tests
+Result: 44 tests passed, zero failures.
+Measured statement-line coverage: annotate 100%/55 lines; raster 98%/118; responsive 99%/124; study_contract 100%/114; preflight 84%/77; validate_study 100%/126. Every measured production module exceeds 80%; Blender API adapter coverage remains unmeasured.
+Integrity recheck: revision 3 study, contract, physical digest, native PNG dimensions/digests and all 22 source inputs match recorded evidence. Prior independent Blender 5.2.3 LTS rebuild/reopen reports retained; no new Blender run claimed for this documentation checkpoint. Origin/main fetched; no workflow/spec/skill drift. JSON/link/diff verification passed.
+
+Manual Verification: current static composition ACCEPTED for continuation
+Exact user responses after closer revision 3 review request: ok lets keep this for now; you can continue.
+Steps presented: compare clean/annotated native desktop and portrait previews and paired sheet for nearer seated feel, tea-service prominence, recognizable cup/scoop, table crop, UI clearance and full tray/tea-ware bounds; inspect saved study/handoff and exact revision 3 digest.
+Scope recorded: retain current closer composition for the static study and freeze this exact layout/camera baseline for downstream pose validation. No additional claim of user executing technical Blender checks; automated/agent evidence covers those. No final product, motion/reach, runtime or lighting acceptance inferred.
+
+Handoff: assets/seated-room-blockout/revisions/layout-3-review/handoff.md plus handoff-acceptance.json. Contract SHA-256 728117fb76b1d63a2383472a4624dcd13518f17c0a71fce535a73e2616dd336a. Reviewed scene and contract bytes preserved. Pose consumer must record revision/digest before work; actual consumption not yet recorded. Lighting review still depends on pose evidence.
+Remaining: code/spec review and separately authorized finalization; Blender API coverage gap retained. Verification initiated 2026-12-13T02:08:08Z.
