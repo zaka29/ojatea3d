@@ -1,0 +1,247 @@
+{
+  "staticLayout": {
+    "status": "passed",
+    "objectsChecked": 7,
+    "method": "evaluated conservative XY bounds; rectangular reservations",
+    "motionClearance": "not-validated"
+  },
+  "visibility": {
+    "desktop": {
+      "table": {
+        "rect": [
+          -0.27119498070351966,
+          425.3622828160138,
+          1440.2711949807035,
+          1134.1616586226576
+        ],
+        "depthRange": [
+          1.2688460805180775,
+          2.2779834327304727
+        ],
+        "marginPixels": -234.16165862265757,
+        "framingPolicy": "context-crop-allowed",
+        "visibleAreaPixels": 683478.31274494
+      },
+      "tray": {
+        "rect": [
+          384.9837131564021,
+          438.35567734753846,
+          1055.0162868435978,
+          554.956415318029
+        ],
+        "depthRange": [
+          1.4321824642852334,
+          1.8659784667225168
+        ],
+        "marginPixels": 345.04358468197097
+      },
+      "kettle": {
+        "rect": [
+          488.5324383879725,
+          333.155482264189,
+          654.9916575049353,
+          471.4662526126641
+        ],
+        "depthRange": [
+          1.6262236200777265,
+          1.8274516555890052
+        ],
+        "marginPixels": 333.155482264189
+      },
+      "caddy": {
+        "rect": [
+          672.7579154879638,
+          367.11309169279946,
+          733.5938761808436,
+          460.3486234311778
+        ],
+        "depthRange": [
+          1.6975519686512666,
+          1.8180462956873313
+        ],
+        "marginPixels": 367.11309169279946
+      },
+      "kyusu": {
+        "rect": [
+          753.6120066174166,
+          391.75135383314665,
+          886.3360867698345,
+          487.1119970020727
+        ],
+        "depthRange": [
+          1.5737085701753157,
+          1.7863994344175431
+        ],
+        "marginPixels": 391.75135383314665
+      },
+      "cup": {
+        "rect": [
+          891.5641535997172,
+          410.4118514975579,
+          953.1973758861468,
+          461.0881350898217
+        ],
+        "depthRange": [
+          1.7110296379650451,
+          1.8026758387638147
+        ],
+        "marginPixels": 410.4118514975579
+      },
+      "scoop": {
+        "rect": [
+          681.5455135467935,
+          481.67321146868005,
+          769.4414806336582,
+          495.18719902515005
+        ],
+        "depthRange": [
+          1.55965043198277,
+          1.5859732488208786
+        ],
+        "marginPixels": 404.81280097484995
+      }
+    },
+    "portrait": {
+      "table": {
+        "rect": [
+          -164.65410188476966,
+          420.27844568067474,
+          554.6541018847697,
+          783.4575831491077
+        ],
+        "depthRange": [
+          2.1083091976944077,
+          3.0698328961689896
+        ],
+        "marginPixels": -164.65410188476972,
+        "framingPolicy": "context-crop-allowed",
+        "visibleAreaPixels": 141639.86361268885
+      },
+      "tray": {
+        "rect": [
+          20.288321345275513,
+          421.7706802443745,
+          369.7116786547245,
+          468.3794891382184
+        ],
+        "depthRange": [
+          2.2785400579704174,
+          2.7180487612513993
+        ],
+        "marginPixels": 20.288321345275506
+      },
+      "kettle": {
+        "rect": [
+          69.75914891551722,
+          361.1655204088989,
+          158.25099965378328,
+          434.2349285561877
+        ],
+        "depthRange": [
+          2.4936685209112506,
+          2.682154506121422
+        ],
+        "marginPixels": 69.75914891551722
+      },
+      "caddy": {
+        "rect": [
+          169.0243903446942,
+          380.0280841013027,
+          202.47446318305856,
+          430.14844405445274
+        ],
+        "depthRange": [
+          2.5615374713976475,
+          2.6725435944303797
+        ],
+        "marginPixels": 169.0243903446942
+      },
+      "kyusu": {
+        "rect": [
+          213.8687598711634,
+          393.1004020490312,
+          284.30192341340955,
+          439.84066276421726
+        ],
+        "depthRange": [
+          2.4320041344344165,
+          2.6402435314161847
+        ],
+        "marginPixels": 105.69807658659045
+      },
+      "cup": {
+        "rect": [
+          291.5809957165717,
+          404.12827465413784,
+          323.86339244545366,
+          430.42338612752206
+        ],
+        "depthRange": [
+          2.5690109949748186,
+          2.6568488229133864
+        ],
+        "marginPixels": 66.13660755454634
+      },
+      "scoop": {
+        "rect": [
+          174.35100179851327,
+          436.2656539596047,
+          221.54871092676163,
+          442.68665699384434
+        ],
+        "depthRange": [
+          2.4098478926533504,
+          2.435577799891517
+        ],
+        "marginPixels": 168.45128907323837
+      }
+    }
+  },
+  "contractSha256": "728117fb76b1d63a2383472a4624dcd13518f17c0a71fce535a73e2616dd336a",
+  "canonicalContractDigest": "56da5edb95bc471a5c9944169aef620359becdc4104d6285000982ee6106f182",
+  "physicalDigest": "7c2f44a2343b1a639131554d63884c09265ef427aa721d7e6ddf1f037de57af4",
+  "studySha256": "1926f40c579fa9374454fb362063ccb05531e642bc84c536ef9761aecc66fbc4",
+  "nativePreviews": {
+    "desktop": {
+      "path": "previews/desktop-1440x900.png",
+      "size": [
+        1440,
+        900
+      ],
+      "sha256": "9b9832e7897b984ee916fc3c73a90be97a5425500c7edfcf3c2bbc68c4482e6d",
+      "cleanPath": "previews/desktop-1440x900-clean.png",
+      "cleanSha256": "80101d65d1414925644190454b5d122d9bffd9386e8d3ef807314d8aaf40fcbe"
+    },
+    "portrait": {
+      "path": "previews/portrait-390x844.png",
+      "size": [
+        390,
+        844
+      ],
+      "sha256": "e07f1a6ea9c62daf8f246edbc69e74b357788cae98b5da62159f330b37ceea46",
+      "cleanPath": "previews/portrait-390x844-clean.png",
+      "cleanSha256": "c80ee4fc590cdc001290876b9e0e547f0a4b85ab93bfd6c649949072c64096cd"
+    },
+    "contactSheet": {
+      "path": "previews/composition-contact-sheet.png",
+      "size": [
+        1902,
+        1024
+      ],
+      "sha256": "5f9448322b708a4e280a21ba445804f04f6469cdce47c254c25ccff31d0c5397"
+    }
+  },
+  "sourceIntegrity": "passed; 22 pinned files",
+  "manualVerification": "pending",
+  "freshReopen": "passed; ../../evidence/phase-3-revision-3-verification/responsive-report.json",
+  "freshRebuild": "passed; identical physical contract digest from independent build",
+  "quality": {
+    "testsPassed": 44, "testsFailed": 0,
+    "statementLineCoverage": {"annotate.py": 100, "raster.py": 98, "responsive.py": 99, "study_contract.py": 100, "preflight.py": 84, "validate_study.py": 100},
+    "blenderApiCoverage": "unmeasured",
+    "userFeedback": "seated feel is a bit too far from the table",
+    "response": "Revision 3 uses closer cameras aimed at tea service; explicitly permits table-context cropping while requiring full tray/vessel/scoop margins and UI clearance.",
+    "manualVerification": "pending for revision 3"
+  },
+  "exportChecks": "not-applicable; no GLB"
+}

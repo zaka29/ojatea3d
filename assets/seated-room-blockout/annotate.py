@@ -62,5 +62,5 @@ def composition_sheet(data, directory):
         sheet.text(x, 15, label, (245, 235, 210, 255))
     sheet.text(24, 960, 'STATIC STUDY - ENTRY AND ACTIVE RESERVATIONS SHOWN TOGETHER FOR REVIEW ONLY', (245, 235, 210, 255))
     sheet.text(24, 982, 'CYAN LID RESTS / GREEN SCOOP HOME / RED DRAINAGE / PURPLE TRAVEL CANDIDATE - MOTION UNVALIDATED', (245, 235, 210, 255))
-    sheet.text(24, 1004, 'LAYOUT REVISION 2 / PHYSICAL METRES / RUNTIME NOT CALIBRATED / FINAL LIGHTING AND POSES PENDING', (245, 235, 210, 255))
+    sheet.text(24, 1004, f'LAYOUT REVISION {data.get("layoutRevision", 3)} / PHYSICAL METRES / RUNTIME NOT CALIBRATED / FINAL LIGHTING AND POSES PENDING', (245, 235, 210, 255))
     write_png(directory / 'composition-contact-sheet.png', sheet.width, sheet.height, sheet.pixels)

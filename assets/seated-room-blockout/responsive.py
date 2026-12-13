@@ -10,7 +10,7 @@ from study_contract import StudyError, finite, require, validate_contract
 
 def camera_profile(size, fov, distance):
     eye = 1.23
-    target = [0, 0, .48]
+    target = [0, 0, .79]
     angle = math.atan2(eye - target[2], distance)
     sine, cosine = math.sin(angle), math.cos(angle)
     rotation = math.pi / 2 - angle
@@ -22,7 +22,8 @@ def camera_profile(size, fov, distance):
             'sensorFit': 'VERTICAL', 'sensorHeight': 24,
             'lensMillimetres': 12 / math.tan(math.radians(fov) / 2),
             'target': target, 'eyeHeight': eye, 'overrides': {},
-            'eyeRationale': '1.23 m physical seated eye; distance solved to retain full table and seven objects, using app 43/48 degree framing intent.',
+            'eyeRationale': '1.23 m seated eye, aimed at tea-service height. Closer response to visual review; full tray and tea ware retained while table edges/legs may crop.',
+            'framingPolicy': {'table': 'context-crop-allowed', 'others': 'full-bounds-required'},
             'minimumMarginPixels': 16, 'render': {'engine': 'CYCLES', 'samples': 24,
             'device': 'CPU', 'denoise': True, 'viewTransform': 'AgX',
             'look': 'None', 'exposure': 0, 'gamma': 1, 'transparent': False}}
@@ -33,7 +34,7 @@ def solve_profiles(data):
     for name, size, fov in (('desktop', [1440, 900], 43), ('portrait', [390, 844], 48)):
         for step in range(400):
             profile = camera_profile(size, fov, 1.6 + .025 * step)
-            projected = [project_bounds(obj['bounds'], profile) for obj in data['objects'].values()]
+            projected = [project_bounds(obj['bounds'], profile) for semantic, obj in data['objects'].items() if semantic != 'table']
             if all(min(p['rect'][0], size[0] - p['rect'][2]) >= 20
                    and p['rect'][1] >= size[1] * .25 and p['rect'][3] <= size[1] * .82
                    for p in projected):
@@ -106,8 +107,18 @@ def validate_views(data):
         require(set(overlays) == {'entry', 'guidance', 'controls'}, f'{name}: missing overlay mapping')
         overlay_rects = [overlay_pixels(item, profile['size']) for item in overlays.values()]
         result[name] = {}
+        require(profile.get('framingPolicy') == {'table': 'context-crop-allowed', 'others': 'full-bounds-required'},
+                f'{name}: invalid or missing framingPolicy')
         for semantic, obj in data['objects'].items():
             record = project_bounds(obj['bounds'], profile)
+            if semantic == 'table':
+                a, b, c, d = record['rect']
+                width, height = profile['size']
+                area = max(0, min(c, width)-max(a, 0)) * max(0, min(d, height)-max(b, 0))
+                require(area >= width * height * .05, f'{name}.table: insufficient visible supporting context')
+                record.update(framingPolicy='context-crop-allowed', visibleAreaPixels=area)
+                result[name][semantic] = record
+                continue
             require(record['marginPixels'] >= minimum, f'{name}.{semantic}: clipped or insufficient margin')
             a, b, c, d = record['rect']
             for x, y, z, w in overlay_rects:

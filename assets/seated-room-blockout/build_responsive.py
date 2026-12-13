@@ -61,7 +61,7 @@ def author(asset_root, output):
     data = json.loads((output / 'foundation/layout-contract.json').read_text())
     previous = json.loads((HERE / 'layout-contract.json').read_text())
     compare_values(previous['objects'], data['objects'], 'Phase 2 source object preservation')
-    data['layoutRevision'] = 2
+    data['layoutRevision'] = 3
     data['status'] = 'phase-3-review-candidate; stabilization-pending-user-review'
     solve_profiles(data)
     scene = bpy.context.scene
@@ -144,7 +144,7 @@ def author(asset_root, output):
               'exportChecks': 'not-applicable; no GLB'}
     verify_inputs(asset_root, data['inputs']['files'])
     write_json(output / 'validation-report.json', report)
-    print(json.dumps({'status': 'passed', 'layoutRevision': 2, 'output': str(output),
+    print(json.dumps({'status': 'passed', 'layoutRevision': data['layoutRevision'], 'output': str(output),
                       'contractSha256': report['contractSha256']}))
 
 

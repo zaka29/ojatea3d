@@ -91,3 +91,51 @@ no incoming workflow/spec/skill drift was found. User manual verification,
 explicit stabilization, the Phase 3 checkpoint and downstream consumption are
 pending. No pose/motion, reach, runtime, final UI or lighting approval is inferred.
 No GLB export is applicable to this study.
+
+## Revision 3: closer seated framing after manual feedback
+
+The user reported: “seated feel is a bit too far from the table”. Revision 2
+was not approved or checkpointed. Before code changes, commit `0c08302` recorded
+the feedback and clarified the active Spec Delta/design: table edges and legs
+may crop as supporting context, while the entire tray, vessels and scoop retain
+their positive margins and UI clearance. Source geometry/scale/layout remains
+unchanged. Revision 2 files and approved Phase 2 artifacts are preserved.
+
+Two new regression tests failed before the camera/policy implementation: the
+old desktop distance exceeded the closer framing target, and missing explicit
+table-crop policy was not rejected. The new checks require a nearer service
+view, reject table completely out of view or undeclared policy, and preserve
+clipping failures for tray, scoop and cup. All **44 tests pass** after the change.
+Measured statement-line coverage: responsive 99% of 124 lines, annotate 100%/55,
+raster 98%/118, contract 100%/114, preflight 84%/77, validation 100%/126. Blender
+API coverage remains unmeasured. No new dependencies.
+
+Desktop camera distance is now 1.600 m (previously 2.475 m); portrait 2.475 m
+(previously 4.750 m). Eye height stays 1.23 m; target Z changes from 0.48 m to
+0.79 m. The complete shared tray/tea layout is unchanged. Portrait cup bounds
+are now approximately 32×26 px and scoop 47×6 px, versus 16×13 and 24×3 px.
+The minimum full-object margin is about 20.3 px. The table's context crop is
+explicit in profile and visibility records and is excluded from the full-object
+UI/margin predicate; it must still occupy at least 5% of the frame's bounding
+area. The exception never applies to tray, vessels or scoop.
+
+Agent inspected the new clean desktop and portrait images: service is larger,
+table legs/edges crop, and the scoop remains supported on the tray. Native
+annotations and paired sheet were generated from the same metadata. Current
+review bundle and identity: [revision 3 handoff](../revisions/layout-3-review/handoff.md).
+User seated-feel approval remains pending; no approval from revision 2 carries
+over. The latest review must use revision 3 and its new contract digest.
+
+Revision 3 saved-scene verification and a separate fresh-build reopen both
+passed in Blender 5.2.3 LTS. All seven objects/resources resolved and all 22
+pinned source files remained unchanged. The independent build has identical
+physical digest `7c2f44a2343b1a639131554d63884c09265ef427aa721d7e6ddf1f037de57af4`.
+Blender projection and the pure validator agree for 112 corners within
+0.000136 px (tolerance 0.002 px). Native preview dimensions/digests and saved
+camera/render settings passed. Reports:
+[review/rebuild](phase-3-revision-3-verification/responsive-report.json) and
+[fresh-build reopen](phase-3-revision-3-fresh-reopen/reopen-report.json).
+Agent inspected both clean previews and the native paired annotated sheet.
+Python compilation, JSON parsing, 32 study-document links and `git diff --check`
+passed before the interruption. No code changed during resume; no repeated
+Blender run or test rerun is claimed. Phase 2 byte digests are unchanged.

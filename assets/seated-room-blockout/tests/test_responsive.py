@@ -25,8 +25,34 @@ class ResponsiveTests(unittest.TestCase):
         self.assertEqual(data['objects'], before)
         for profile in report.values():
             self.assertEqual(len(profile), 7)
-            self.assertTrue(all(item['marginPixels'] >= 12 for item in profile.values()))
+            self.assertTrue(all(item['marginPixels'] >= 12 for name, item in profile.items() if name != 'table'))
         self.assertEqual(data['profiles']['portrait']['overrides'], {})
+
+    def test_close_seated_service_framing_allows_only_declared_table_context_crop(self):
+        data = study()
+        self.assertLess(-data['profiles']['desktop']['matrix'][1][3], 1.9)
+        self.assertLess(-data['profiles']['portrait']['matrix'][1][3], 3)
+        result = validate_views(data)
+        for name, records in result.items():
+            self.assertEqual(records['table']['framingPolicy'], 'context-crop-allowed')
+            self.assertGreater(records['table']['visibleAreaPixels'], 0)
+            self.assertTrue(all(v['marginPixels'] >= 16 for k, v in records.items() if k != 'table'))
+        for semantic in ('tray', 'scoop', 'cup'):
+            broken = copy.deepcopy(data)
+            broken['objects'][semantic]['bounds']['max'][0] = 9
+            with self.subTest(semantic=semantic), self.assertRaisesRegex(StudyError, semantic):
+                validate_views(broken)
+
+    def test_table_cannot_be_moved_out_of_view_or_have_undeclared_crop(self):
+        data = study()
+        data['objects']['table']['bounds']['min'][0] = 50
+        data['objects']['table']['bounds']['max'][0] = 51
+        with self.assertRaisesRegex(StudyError, 'table'):
+            validate_views(data)
+        data = study()
+        data['profiles']['portrait'].pop('framingPolicy', None)
+        with self.assertRaisesRegex(StudyError, 'framingPolicy'):
+            validate_views(data)
 
     def test_clipped_portrait_cup_and_kettle_are_rejected(self):
         for name in ('cup', 'kettle'):

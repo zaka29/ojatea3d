@@ -1,14 +1,20 @@
 # Seated room blockout
 
-Phase 3 review candidate: [layout revision 2 handoff](revisions/layout-2-review/handoff.md).
+Phase 3 review candidate: [layout revision 3 handoff](revisions/layout-3-review/handoff.md).
 It contains the new desktop/portrait previews, exact contract identity and
 manual review steps. User verification and stabilization are pending. The root
 `.blend` and contract described below remain the approved Phase 2 artifacts.
 
-Phase 3 uses standard-library projection/PNG/annotation tooling. All 42 tests
+Phase 3 uses standard-library projection/PNG/annotation tooling. All 44 tests
 pass; new modules measure 99% responsive, 98% raster and 100% annotation
 statement-line coverage. Blender API paths remain unmeasured. Exact commands
 and limitations are in [Phase 3 evidence](evidence/phase-3.md).
+
+Revision 3 responds to the user's distant-seating feedback with closer cameras
+aimed at the tea service. Table edges/legs may crop as context; the complete tray
+and tea ware retain their margins. Revision 2 is preserved for comparison and
+has not been approved. Its reproduction commands refer to its historical source
+hashes; the current builder produces revision 3.
 
 Phase 1 foundation and user manual verification passed; its checkpoint and Git
 Notes are published. Phase 2 now supplies an editable linked room, scoop and
