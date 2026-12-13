@@ -232,7 +232,7 @@
     }
   },
   "sourceIntegrity": "passed; 22 pinned files",
-  "manualVerification": "pending",
+  "manualVerification": "current closer static composition accepted for continuation; see handoff-acceptance.json",
   "freshReopen": "passed; ../../evidence/phase-3-revision-3-verification/responsive-report.json",
   "freshRebuild": "passed; identical physical contract digest from independent build",
   "quality": {
@@ -241,7 +241,9 @@
     "blenderApiCoverage": "unmeasured",
     "userFeedback": "seated feel is a bit too far from the table",
     "response": "Revision 3 uses closer cameras aimed at tea service; explicitly permits table-context cropping while requiring full tray/vessel/scoop margins and UI clearance.",
-    "manualVerification": "pending for revision 3"
+    "manualVerification": "user retained revision 3 for now and authorized continuation",
+    "actualUserResponses": ["ok lets keep this for now", "you can continue"],
+    "acceptanceScope": "current static layout/camera baseline for pose validation; final product, motion and lighting acceptance remain downstream"
   },
   "exportChecks": "not-applicable; no GLB"
 }

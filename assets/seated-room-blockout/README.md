@@ -2,7 +2,9 @@
 
 Phase 3 review candidate: [layout revision 3 handoff](revisions/layout-3-review/handoff.md).
 It contains the new desktop/portrait previews, exact contract identity and
-manual review steps. User verification and stabilization are pending. The root
+manual review steps. The user retained revision 3 for the current static study
+and authorized continuation; its [acceptance record](revisions/layout-3-review/handoff-acceptance.json)
+freezes the exact baseline for pose validation. The root
 `.blend` and contract described below remain the approved Phase 2 artifacts.
 
 Phase 3 uses standard-library projection/PNG/annotation tooling. All 44 tests

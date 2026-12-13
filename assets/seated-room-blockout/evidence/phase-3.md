@@ -139,3 +139,23 @@ Agent inspected both clean previews and the native paired annotated sheet.
 Python compilation, JSON parsing, 32 study-document links and `git diff --check`
 passed before the interruption. No code changed during resume; no repeated
 Blender run or test rerun is claimed. Phase 2 byte digests are unchanged.
+
+## Phase 3 acceptance and continuation
+
+After the closer revision 3 previews and exact handoff identity were presented,
+the user responded “ok lets keep this for now”, then “you can continue”. These
+responses retain the current closer composition for the static study and
+authorize continuation. The exact revision/digest is frozen as the input
+baseline for downstream pose validation; final product and lighting acceptance
+are not inferred. The [acceptance record](../revisions/layout-3-review/handoff-acceptance.json)
+records the actual wording and scope. It supersedes generation-time pending
+fields in the immutable contract/reopen snapshots without altering their digests.
+
+At Phase 3 close, origin/main was fetched again and no incoming workflow/spec/
+skill drift was found. Reviewed study, contract and canonical physical digests,
+all native preview sizes/digests and 22 pinned source inputs were checked again
+against recorded evidence. Existing independent Blender rebuild/reopen results
+are retained; no new Blender run is claimed for this documentation checkpoint.
+The handoff is available through the repository bundle. The pose consumer must
+record revision 3 and its exact contract digest before work; actual consumption
+has not yet been recorded. Lighting review remains dependent on pose evidence.

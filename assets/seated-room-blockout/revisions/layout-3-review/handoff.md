@@ -1,7 +1,10 @@
 # Layout revision 3: closer seated framing
 
-Review candidate responding to: “seated feel is a bit too far from the table”.
-This revision supersedes revision 2 for review; it is not stabilized or approved.
+Current static-study baseline responding to: “seated feel is a bit too far from
+the table”. The user retained revision 3 with “ok lets keep this for now”, then
+authorized continuation with “you can continue”. The exact baseline is frozen
+for pose validation; this is provisional study acceptance, not final product or
+lighting approval. See [the acceptance record](handoff-acceptance.json).
 The physical layout, source scale, furnishing/scoop geometry and reservations
 are unchanged. Only the cameras and declared table framing policy changed from
 revision 2. The approved Phase 2 artifacts are also preserved.
@@ -75,10 +78,12 @@ confirm physical scale and cameras match the contract. The window stays
 physically left/front; it is outside the narrow portrait crop. Lighting and
 state overlays remain provisional static study graphics.
 
-Confirm whether **revision 3 and the exact contract digest above** can be
-stabilized for pose work. Approval of older candidates does not approve this
-revision. Until then the Phase 3 checkpoint and downstream consumption remain
-pending. After stabilization, the pose consumer records this revision/digest;
-any later camera/layout change requires a new revision and revalidation of both
-views. Lighting review still depends on layout stabilization plus pose evidence.
+**Revision 3 and the exact contract digest above** are the current baseline for
+pose validation. The pose consumer must record this revision/digest before
+authoring; actual downstream consumption is not yet recorded. Any later
+camera/layout change requires a new revision and revalidation of both views and
+affected pose evidence. Lighting review still depends on this layout baseline
+plus pose evidence. The immutable authored contract and original verification
+reports keep their generation-time pending fields; the acceptance record
+documents the subsequent user response without changing reviewed digests.
 No reach/motion, runtime, final material/light or UI contrast acceptance is claimed.
