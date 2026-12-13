@@ -3,3 +3,7 @@ evidence/coverage/*.cover
 # Preserve the first local trial, but publish the verified root study only.
 evidence/phase-2-study/
 *.blend1
+# Local intermediate/reproduction outputs; published verification reports remain tracked.
+revisions/layout-2/
+revisions/layout-2-review/foundation/
+evidence/phase-3-fresh-build/

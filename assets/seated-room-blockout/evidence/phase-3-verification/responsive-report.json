@@ -1,0 +1,228 @@
+{
+  "status": "passed",
+  "layoutRevision": 2,
+  "studySha256": "6f93779c5cbfd3f5ab9f3e0a389b5c37d50bf4ec388a7116a478a3da2611c94e",
+  "contractSha256": "a7fb123357f6eae12a95d7ed2101015c9f19c0f434b57dd04bfe8c97d3165400",
+  "physicalDigest": "42d8d0cd49091eba4ad5e020c0c6c8f6282eb6f1a617f8be673125adc4b2ed52",
+  "visibility": {
+    "desktop": {
+      "table": {
+        "rect": [
+          286.9629436348847,
+          312.1220877404181,
+          1153.0370563651152,
+          736.8796051480464
+        ],
+        "depthRange": [
+          2.110473617044846,
+          3.1314098756592195
+        ],
+        "marginPixels": 163.12039485195362
+      },
+      "tray": {
+        "rect": [
+          508.7838630342171,
+          313.9464901460621,
+          931.2161369657829,
+          370.58859854871037
+        ],
+        "depthRange": [
+          2.271627812912236,
+          2.7031588153551134
+        ],
+        "marginPixels": 313.9464901460621
+      },
+      "kettle": {
+        "rect": [
+          566.9510913554943,
+          239.29732634214454,
+          675.4047711246935,
+          329.15862284539645
+        ],
+        "depthRange": [
+          2.4594622680361637,
+          2.6639532101490175
+        ],
+        "marginPixels": 239.29732634214454
+      },
+      "caddy": {
+        "rect": [
+          688.3226890004357,
+          262.6531549493637,
+          729.1151236851211,
+          324.1764605912413
+        ],
+        "depthRange": [
+          2.531650920991985,
+          2.654619852841879
+        ],
+        "marginPixels": 262.6531549493637
+      },
+      "kyusu": {
+        "rect": [
+          742.8897403045237,
+          278.7743874609419,
+          828.6343908845394,
+          335.9847372398637
+        ],
+        "depthRange": [
+          2.4095916877494754,
+          2.6232044930245593
+        ],
+        "marginPixels": 278.7743874609419
+      },
+      "cup": {
+        "rect": [
+          837.1776899505809,
+          292.33314863337904,
+          876.6707605258892,
+          324.5118246450965
+        ],
+        "depthRange": [
+          2.5467906091573327,
+          2.6393638125364056
+        ],
+        "marginPixels": 292.33314863337904
+      },
+      "scoop": {
+        "rect": [
+          694.9875125303333,
+          331.6325479910496,
+          752.1589111932615,
+          339.4466471899099
+        ],
+        "depthRange": [
+          2.3978245458854537,
+          2.424273231143284
+        ],
+        "marginPixels": 331.6325479910496
+      }
+    },
+    "portrait": {
+      "table": {
+        "rect": [
+          20.7792871224555,
+          366.62676260236907,
+          369.2207128775445,
+          536.7053267943884
+        ],
+        "depthRange": [
+          4.352307130812543,
+          5.302815695937515
+        ],
+        "marginPixels": 20.7792871224555
+      },
+      "tray": {
+        "rect": [
+          107.00148103127876,
+          364.0734139911896,
+          282.9985189687212,
+          380.3882996968757
+        ],
+        "depthRange": [
+          4.523798389738168,
+          4.964028747470049
+        ],
+        "marginPixels": 107.00148103127876
+      },
+      "kettle": {
+        "rect": [
+          129.15522293185222,
+          330.39470782324213,
+          175.0016231527189,
+          367.68084911273075
+        ],
+        "depthRange": [
+          4.7431122374106565,
+          4.928724847359975
+        ],
+        "marginPixels": 129.15522293185222
+      },
+      "caddy": {
+        "rect": [
+          181.16736680018553,
+          340.57262204171354,
+          198.98033035408076,
+          366.5308604668504
+        ],
+        "depthRange": [
+          4.810183029747132,
+          4.919081262248856
+        ],
+        "marginPixels": 181.16736680018553
+      },
+      "kyusu": {
+        "rect": [
+          205.1946779052719,
+          347.2833515698576,
+          241.4105384844089,
+          369.22012291214816
+        ],
+        "depthRange": [
+          4.679597652746857,
+          4.886679271144237
+        ],
+        "marginPixels": 148.5894615155911
+      },
+      "cup": {
+        "rect": [
+          247.33194915621908,
+          353.5307770647773,
+          263.73434966247,
+          366.6092817127535
+        ],
+        "depthRange": [
+          4.816390548070967,
+          4.903335513442881
+        ],
+        "marginPixels": 126.26565033753002
+      },
+      "scoop": {
+        "rect": [
+          184.3119809862353,
+          367.08065651362426,
+          208.74173819026925,
+          369.9970322814359
+        ],
+        "depthRange": [
+          4.65576873854457,
+          4.681346605744048
+        ],
+        "marginPixels": 181.25826180973075
+      }
+    }
+  },
+  "independentProjection": {
+    "cornersCompared": 112,
+    "maximumPixelError": 0.0003687176333073694,
+    "tolerancePixels": 0.002
+  },
+  "savedRenderSettings": {
+    "engine": "CYCLES",
+    "samples": 24,
+    "device": "CPU",
+    "denoise": true,
+    "viewTransform": "AgX",
+    "look": "None",
+    "exposure": 0.0,
+    "gamma": 1.0,
+    "transparent": false
+  },
+  "nativePreviewDimensionsAndDigests": "passed",
+  "freshRebuild": {
+    "status": "passed",
+    "physicalDigest": "42d8d0cd49091eba4ad5e020c0c6c8f6282eb6f1a617f8be673125adc4b2ed52",
+    "contractComparison": "physical fields and inputs within numeric tolerance; canonical physical digest identical",
+    "renderPixelIdentity": "not-required"
+  },
+  "geometryReport": "geometry/reopen-report.json",
+  "manualApproval": "pending",
+  "limits": [
+    "No runtime calibration",
+    "No continuous motion/reach validation",
+    "Small portrait vessels require native-size visual review",
+    "Blender API coverage unmeasured"
+  ],
+  "blenderVersion": "5.2.3 LTS",
+  "exportChecks": "not-applicable; no GLB"
+}
