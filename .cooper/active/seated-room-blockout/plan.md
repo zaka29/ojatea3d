@@ -1,6 +1,6 @@
 # Seated room blockout implementation plan
 
-Implementation authorized by the user on 22 November 2026. Phase 1 automated and manual verification passed; branch and Git Notes published on 28 November 2026. No room/layout artifact approval is recorded.
+Implementation authorized by the user on 22 November 2026. Phase 1 automated and manual verification passed; branch and Git Notes published on 28 November 2026. Phase 2 physical/static manual verification passed on 13 December 2026; [checkpoint: dafb4e6] and its Git Note are published. Phase 3 stabilization and downstream acceptance remain pending.
 
 Implementation order: this layout study → `ritual-pose-clearance` → `room-lighting-review`. Parallel planning does not relax these dependencies. References and proposed output paths are specified in [design.md](design.md); requirements are in the [scene-geometry delta](spec-deltas/scene-geometry/spec.md).
 
@@ -36,12 +36,12 @@ Resume evidence: [Phase 1 execution record](../../../assets/seated-room-blockout
   - [x] Green: implement evaluated support/bounds and reservation checks; serialize authoritative transforms, dimensions and margins to the contract. Seven authored IDs, world matrices/bounds/anchors, source mapping, support regions, room/scoop geometry and independent reservations serialized.
   - [x] Refactor: consolidate geometry/frame conversions, rerun regression checks and measure >80% coverage for executable logic; separately record Blender-dependent gaps. 29 tests pass; trace statement-line coverage: contract 100%/114 lines, preflight 84%/77, static/snapshot validation 100%/126. Blender adapters remain uninstrumented; no whole-authoring coverage claim.
 - [x] Inspect the study in Blender: physical scale, source preservation, editable shell/scoop, clear required silhouettes, distinct lid rests, accessible service areas and tentative room clearance. Record observations; do not claim reach ergonomics or motion acceptance from static checks. Fresh background reopen and three rendered inspection views reviewed; see [Phase 2 evidence](../../../assets/seated-room-blockout/evidence/phase-2.md). Static arrangement and provisional cameras only; no downstream handoff.
-- [~] Phase 2 verification and checkpoint.
+- [x] Phase 2 verification and checkpoint. [checkpoint: dafb4e6]
   - [x] Run `git fetch origin main`; inspect workflow/spec changes and integrate relevant updates. Fetch succeeded after shared-Git metadata escalation; no incoming definition/spec/skill drift.
   - [x] Run all relevant authoring/validation tests and measured coverage, Blender geometry/resource checks, source-integrity checks and `git diff --check`. Save/reopen the study and check unit scale, hierarchy, contact and cameras. 29 tests pass; measured coverage above. Blender 5.2.3 LTS fresh reopen matches actual evaluated instances, local room nodes, anchors, cameras and units; 22 unchanged pinned files, no missing resources. Spatial/matrix tolerance 1e-6, FOV tolerance 1e-5 degrees. Three inspection PNGs reviewed. Export checks not applicable; no GLB added.
-  - [ ] Present exact Blender/manual verification steps and expected physical/layout outcomes through the interactive question tool; await and record the actual functional-phase response, preserving unresolved findings.
-  - [ ] Commit the checkpoint, attach accurate task/phase Git Notes and record hashes. Push `git push origin seated-room-blockout`.
-  - [ ] Before `git push origin refs/notes/commits`, check remote notes existence, fetch to `refs/notes/cooper-remote`, merge into commits notes if present and resolve conflicts; only exit 2 means absent. Never force notes; fetch/merge/retry concurrent updates.
+  - [x] Present exact Blender/manual verification steps and expected physical/layout outcomes through the interactive question tool; await and record the actual functional-phase response, preserving unresolved findings. Actual user response on 13 December 2026: “manual check passed. check point Phase 2”. Approval covers physical/static checks only.
+  - [x] Commit the checkpoint, attach accurate task/phase Git Notes and record hashes. Checkpoint `dafb4e6` published with `git push origin seated-room-blockout`. At checkpoint, all 29 tests passed again; statement-line coverage contract 100%, preflight 84%, validation 100%. All 22 pinned source hashes and reviewed study/contract digests rechecked unchanged. No new Blender run claimed; prior fresh-reopen evidence retained. Blender adapter coverage remains unmeasured.
+  - [x] Before `git push origin refs/notes/commits`, remote notes existed at `4de0818`; fetched to `refs/notes/cooper-remote` and merged (already up to date), then published without force as `f4625c7`. No conflicts or overwrites.
 
 ## Phase 3: Responsive previews and downstream contract
 
