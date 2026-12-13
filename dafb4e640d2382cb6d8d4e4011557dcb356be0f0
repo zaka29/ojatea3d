@@ -1,0 +1,16 @@
+Phase 2 Checkpoint Verification
+
+Automated Tests: PASSED
+Command (from assets/seated-room-blockout): python3 -m trace --count --summary --missing --coverdir evidence/coverage --ignore-dir /Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10 --module unittest discover -s tests
+Result: 29 tests passed, 0 failures.
+Measured statement-line coverage: study_contract.py 100% of 114 lines; preflight.py 84% of 77; validate_study.py 100% of 126. Each measured production module exceeds 80%. Blender API adapter coverage remains unmeasured.
+Integrity recheck: 22 pinned source files unchanged; study and contract SHA-256 match recorded fresh-reopen report; static layout validator passed for seven objects. Prior Blender 5.2.3 LTS fresh-reopen and three visual inspections retained; no new Blender run claimed. GLB export not applicable.
+Fetched origin/main; no workflow/spec/skill drift. git diff --check passed.
+
+Manual Verification: APPROVED
+Steps presented: inspect Metric scale and six independent collections, linked source preservation and editable shell/scoop, table 0.720 m and service 0.756 m, supported bases, seated/room silhouettes and left/front window, separate lid rests/scoop home/drainage channel, scoop anchors/opening dimensions, seven-object resource and source-integrity report.
+Actual user response on 2026-12-13: manual check passed. check point Phase 2
+
+Changed paths: assets/seated-room-blockout/README.md, evidence/phase-2.md and validation-report.json record actual approval. Authored study and contract preserved without changing reviewed digests.
+Outstanding: Blender API coverage unmeasured; Phase 3 responsive previews, stabilization and downstream handoff pending. No runtime calibration, reach/motion or final lighting acceptance claimed.
+Timestamp: 2026-12-13T00:25:50Z
