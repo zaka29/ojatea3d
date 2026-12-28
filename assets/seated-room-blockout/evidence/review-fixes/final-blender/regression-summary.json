@@ -1,0 +1,113 @@
+{
+  "blenderVersion": "5.2.3 LTS",
+  "cases": [
+    {
+      "case": "baseline",
+      "expected": "passed",
+      "observed": "passed",
+      "ok": true,
+      "error": null
+    },
+    {
+      "case": "hidden-cup",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render visibility.cup: missing or hidden required geometry: {'renderable': False, 'blockers': ['STUDY_cup: hidden from render/camera or holdout']}"
+    },
+    {
+      "case": "hidden-scoop-bowl",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render visibility.scoop: missing or hidden required geometry: {'renderable': False, 'blockers': ['scoop_bowl: hidden from render/camera or holdout']}"
+    },
+    {
+      "case": "hidden-furnishings",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render visibility.table: missing or hidden required geometry: {'renderable': False, 'blockers': ['ViewLayer: excluded/hidden containing collection']}"
+    },
+    {
+      "case": "excluded-furnishings",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render visibility.table: missing or hidden required geometry: {'renderable': False, 'blockers': ['ViewLayer: excluded/hidden containing collection']}"
+    },
+    {
+      "case": "holdout-furnishings",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render visibility.table: missing or hidden required geometry: {'renderable': False, 'blockers': ['ViewLayer: excluded/hidden containing collection']}"
+    },
+    {
+      "case": "cup-camera-invisible",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render visibility.cup: missing or hidden required geometry: {'renderable': False, 'blockers': ['STUDY_cup: hidden from render/camera or holdout']}"
+    },
+    {
+      "case": "key-energy",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render state.lights.window_key.energy: numeric drift (160.0 vs 0.0; tolerance 1e-06)"
+    },
+    {
+      "case": "key-color",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render state.lights.window_key.color[0]: numeric drift (1.0 vs 0.0; tolerance 1e-06)"
+    },
+    {
+      "case": "key-transform",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render state.lights.window_key.matrix[0][3]: numeric drift (-1.4500000476837158 vs 0.0; tolerance 1e-06)"
+    },
+    {
+      "case": "hidden-lights-collection",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render state.lights.gentle_fill.visibility.viewLayers.ViewLayer: value drift"
+    },
+    {
+      "case": "excluded-lights-collection",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render state.lights.gentle_fill.visibility.viewLayers.ViewLayer: value drift"
+    },
+    {
+      "case": "hdr-strength",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render state.world.nodes.Background.inputs.1:Strength: numeric drift (0.07999999821186066 vs 0.0; tolerance 1e-06)"
+    },
+    {
+      "case": "paper-emission",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render state.materials.definitions.Room | diffuse paper.nodes.nodes.Principled BSDF.inputs.29:Emission Strength: numeric drift (0.3499999940395355 vs 0.0; tolerance 1e-06)"
+    },
+    {
+      "case": "room-material-assignment",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "render state.materials.assignments.rear_plaster.materials[0]: value drift"
+    }
+  ],
+  "passed": 15,
+  "total": 15,
+  "studyUnchanged": true
+}

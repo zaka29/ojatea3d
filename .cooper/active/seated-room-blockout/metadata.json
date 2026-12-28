@@ -1,0 +1,13 @@
+{
+  "track_id": "seated-room-blockout",
+  "type": "feature",
+  "status": "in_progress",
+  "created_at": "2026-11-18T08:49:59Z",
+  "title": "Physical-scale seated room and responsive composition study",
+  "planning_state": "implementation_authorized",
+  "implementation_started": true,
+  "base_commit": "3045ae384e239ba8d41d537d3347496d6128960e",
+  "reference_branch": "feat/room-furnishing-studies",
+  "reference_commit": "bd66a700f2cfa20dc25d859081aeae13276a4974",
+  "downstream_tracks": ["ritual-pose-clearance", "room-lighting-review"]
+}

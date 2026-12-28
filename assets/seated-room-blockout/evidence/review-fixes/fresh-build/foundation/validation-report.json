@@ -1,0 +1,16 @@
+{
+  "staticLayout": {
+    "status": "passed",
+    "objectsChecked": 7,
+    "method": "evaluated conservative XY bounds; rectangular reservations",
+    "motionClearance": "not-validated"
+  },
+  "sourceIntegrity": "passed",
+  "blenderVersion": "5.2.3 LTS",
+  "knownLimits": {
+    "exportChecks": "not-applicable; no GLB",
+    "motionClearance": "not-validated",
+    "responsiveFraming": "Phase 3 pending",
+    "manualApproval": "pending"
+  }
+}

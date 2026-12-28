@@ -1,0 +1,31 @@
+{
+  "layoutRevision": 3,
+  "status": "accepted-current-static-study-baseline",
+  "recordedAt": "2026-12-13T02:08:08Z",
+  "contractSha256": "728117fb76b1d63a2383472a4624dcd13518f17c0a71fce535a73e2616dd336a",
+  "studySha256": "1926f40c579fa9374454fb362063ccb05531e642bc84c536ef9761aecc66fbc4",
+  "physicalDigest": "7c2f44a2343b1a639131554d63884c09265ef427aa721d7e6ddf1f037de57af4",
+  "actualUserResponses": ["ok lets keep this for now", "you can continue"],
+  "interpretation": "User retained the closer revision 3 composition for the current static study and authorized continuation. Freeze this exact baseline for downstream pose validation; the composition can be revisited through a new versioned revision.",
+  "manualReviewScope": "Acceptance of current closer seated composition following native-preview review and feedback; technical source/resource/geometry checks are supported by automated and agent inspection evidence.",
+  "stabilizationScope": "Current static layout/camera baseline for pose validation, not final product or lighting approval.",
+  "poseConsumer": {
+    "track": "ritual-pose-clearance",
+    "mustRecord": ["layoutRevision", "contractSha256"],
+    "contract": "layout-contract.json",
+    "editableStudy": "seated-room-study.blend",
+    "consumptionStatus": "not-yet-recorded",
+    "revisionRule": "Any physical layout or camera change requires a new monotonic revision and revalidation of both desktop and portrait views and affected pose evidence."
+  },
+  "lightingConsumer": {
+    "track": "room-lighting-review",
+    "requires": ["accepted layout baseline", "downstream pose evidence"]
+  },
+  "remainingLimits": [
+    "Runtime coordinates remain uncalibrated.",
+    "Continuous motion, reach and six-state pose clearance belong to the pose track.",
+    "Final material, light, UI/focus and contrast acceptance remain downstream.",
+    "Blender API coverage remains unmeasured; pure-Python coverage is measured separately."
+  ],
+  "snapshotStatusRule": "The immutable authored contract and original verification reports retain their generation-time pending status. This subsequent acceptance record and the aggregate validation report record the later user response without changing reviewed artifact digests."
+}

@@ -1,0 +1,42 @@
+{
+  "status": "source-derived reference, not a physical study camera or browser capture",
+  "sources": ["src/App.tsx: CameraRig", "src/sceneLayout.ts: TRAY_SURFACE_Y"],
+  "sourceFileHashes": "input-manifest.json appReference.files",
+  "runtimeCoordinates": {
+    "up": "+Y",
+    "units": "procedural scene units; no agreed physical scale",
+    "traySurfaceY": -0.561,
+    "initializedPosition": [0, 1.45, 3.8],
+    "initializedLookAt": [0, -0.1, -1.3],
+    "near": 0.1,
+    "far": 30
+  },
+  "settledIdleProfilesWithoutPointerOffset": {
+    "desktop": {
+      "size": [1440, 900],
+      "verticalFovDegrees": 43,
+      "position": [0, 1.45, 3.8],
+      "entryEulerYXZRadians": [-0.29, 0, 0],
+      "enteredEulerYXZRadians": [-0.13, 0, 0]
+    },
+    "portrait": {
+      "size": [390, 844],
+      "verticalFovDegrees": 48,
+      "position": [0, 1.25, 11.580732944908128],
+      "entryEulerYXZRadians": [-0.29, 0, 0],
+      "enteredEulerYXZRadians": [-0.13, 0, 0]
+    }
+  },
+  "derivation": {
+    "portraitThresholdAspect": 0.9,
+    "distance": "max(3.8, 2.65 / (tan(verticalFovDegrees * pi / 360) * width / height) - 1.3)",
+    "basisOnlyMapping": "Blender (x,y,z) to Y-up (x,z,-y); this is not a runtime calibration",
+    "runtimeCalibration": "not-calibrated"
+  },
+  "limits": [
+    "Idle settled values only; camera updates pause during object gestures",
+    "Entry initialization look-at is not the settled entry orientation",
+    "Reduced motion changes convergence; it does not establish a physical camera",
+    "Physical eye height, lens, orientation and portrait framing remain to be authored"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "branch": "feat/room-furnishing-studies",
+  "commit": "bd66a700f2cfa20dc25d859081aeae13276a4974",
+  "references": [
+    "plan.md", "docs/asset-brief.md", "assets/room-setting/README.md",
+    "assets/room-setting/setting-metadata.json", "assets/room-setting/assemble_setting.py",
+    "public/environment/README.md", "public/environment/lebombo_1k.hdr"
+  ],
+  "assets": {
+    "table": {
+      "file": "assets/table-tray/table-tray-reference.blend",
+      "collection": "TABLE | Export asset",
+      "anchors": ["table_root", "table_anchor_base", "table_anchor_surface"]
+    },
+    "tray": {
+      "file": "assets/table-tray/table-tray-reference.blend",
+      "collection": "TRAY | Export asset",
+      "anchors": ["tray_root", "tray_anchor_base", "tray_anchor_surface", "tray_anchor_channel"]
+    },
+    "kettle": {
+      "file": "assets/kettle/kettle-reference.blend",
+      "collection": "KETTLE | Export asset",
+      "anchors": ["kettle_root", "kettle_lid", "kettle_handle", "kettle_anchor_base", "kettle_anchor_opening", "kettle_anchor_spout_tip", "kettle_anchor_handle_pivot"]
+    },
+    "caddy": {
+      "file": "assets/teabox/teabox-reference.blend",
+      "collection": "TEABOX | Export asset",
+      "anchors": ["teabox_root", "teabox_lid", "teabox_anchor_base", "teabox_anchor_opening", "teabox_anchor_scoop_entry"]
+    },
+    "kyusu": {
+      "file": "assets/kyusu/kyusu-reference.blend",
+      "collection": "KYUSU | Export asset",
+      "anchors": ["kyusu_root", "kyusu_lid", "anchor_base", "anchor_opening", "anchor_spout_tip", "anchor_grip", "anchor_lid_seat"]
+    },
+    "cup": {
+      "file": "assets/cup/cup-reference.blend",
+      "collection": "CUP | Export asset",
+      "anchors": ["cup_root", "cup_anchor_base", "cup_anchor_opening", "cup_anchor_sip_edge"]
+    }
+  }
+}
