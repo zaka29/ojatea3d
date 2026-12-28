@@ -18,6 +18,7 @@ from annotate import annotate_profile, composition_sheet
 from build_study import bounds_of, build, write_json
 from preflight import HERE, WORKSPACE
 from raster import read_png, write_png
+from render_state import render_manifest
 from responsive import canonical_digest, physical_digest, png_size, solve_profiles, validate_views
 from study_contract import guard_output, require, sha256, verify_inputs
 from validate_study import compare_values, validate_layout
@@ -98,7 +99,8 @@ def author(asset_root, output):
     data['inputs']['files'] = json.loads((HERE / 'input-manifest.json').read_text())['files']
     data['inputs']['authoringHashes'] = {name: sha256(HERE / name) for name in (
         'build_study.py', 'inspect_sources.py', 'preflight.py', 'study_contract.py',
-        'validate_study.py', 'responsive.py', 'raster.py', 'annotate.py', 'build_responsive.py')}
+        'validate_study.py', 'responsive.py', 'raster.py', 'annotate.py', 'build_responsive.py',
+        'render_contract.py', 'render_state.py')}
     data['inputs']['phase2ContractSha256'] = sha256(HERE / 'layout-contract.json')
     data['inputs']['cameraIntentSha256'] = sha256(HERE / 'camera-reference.json')
     data['room']['render'] = data['profiles']['desktop']['render']
@@ -132,6 +134,7 @@ def author(asset_root, output):
     scene.render.filepath = '//previews/desktop-1440x900-clean.png'
     bpy.ops.wm.save_as_mainfile(filepath=str(output / 'seated-room-study.blend'), relative_remap=True)
     write_json(output / 'layout-contract.json', data)
+    write_json(output / 'render-state.json', render_manifest(scene, output / 'seated-room-study.blend', output / 'layout-contract.json'))
     write_json(output / 'input-manifest.json', json.loads((HERE / 'input-manifest.json').read_text()))
     report = {'staticLayout': validate_layout(data), 'visibility': validate_views(data),
               'contractSha256': sha256(output / 'layout-contract.json'),

@@ -1,5 +1,12 @@
 # Seated room blockout
 
+Review-fix publication: [verification record](evidence/review-fixes/publication.md).
+The current validator requires a hash-bound `render-state.json` alongside its
+study and contract. The accepted revision 3 bundle includes this sidecar; fresh
+builds generate it automatically. Historical Phase 2/revision 2 bundles retain
+their original artifacts and are not migrated by this change. Their earlier
+verification commands describe the historical tool version.
+
 Phase 3 review candidate: [layout revision 3 handoff](revisions/layout-3-review/handoff.md).
 It contains the new desktop/portrait previews, exact contract identity and
 manual review steps. The user retained revision 3 for the current static study

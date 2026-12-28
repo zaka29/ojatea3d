@@ -7,7 +7,7 @@ import tempfile
 import unittest
 
 from study_contract import StudyError
-from responsive import solve_profiles, project_bounds, validate_views, canonical_digest, png_size, physical_digest
+from responsive import solve_profiles, project_bounds, validate_views, canonical_digest, png_size, physical_digest, compare_rebuild_inputs
 
 
 def study():
@@ -72,6 +72,18 @@ class ResponsiveTests(unittest.TestCase):
         with self.assertRaises(StudyError):
             validate_views(data)
 
+    def test_sensor_and_target_metadata_must_agree_with_camera(self):
+        for key, value in (
+            ('sensorHeight', 48), ('sensorHeight', 0), ('sensorHeight', float('nan')),
+            ('sensorFit', 'HORIZONTAL'), ('target', [0, 0, -100]),
+            ('target', [0, 0, float('nan')]), ('target', [0, 0]),
+            ('target', [0, -9, 3]),
+        ):
+            data = study()
+            data['profiles']['desktop'][key] = value
+            with self.subTest(key=key, value=value), self.assertRaisesRegex(StudyError, key):
+                validate_views(data)
+
     def test_overlays_cannot_cover_required_objects_or_escape_view(self):
         for rect in ([0, 0, 1, 1], [-.1, 0, .2, .1], [0, 0, .2, float('nan')]):
             data = study()
@@ -124,3 +136,16 @@ class ResponsiveTests(unittest.TestCase):
         self.assertEqual(physical_digest(data), physical_digest(changed))
         changed['profiles']['portrait']['matrix'][1][3] -= .01
         self.assertNotEqual(physical_digest(data), physical_digest(changed))
+
+    def test_verifier_upgrade_requires_explicit_provenance_acknowledgement(self):
+        before = {'sourceCommit': 'pinned', 'files': {'cup': 'pinned-hash'},
+                  'authoringHashes': {'builder.py': 'old-code'}}
+        after = copy.deepcopy(before)
+        compare_rebuild_inputs(before, after)
+        after['authoringHashes']['builder.py'] = 'new-code'
+        with self.assertRaisesRegex(StudyError, 'authoringHashes'):
+            compare_rebuild_inputs(before, after)
+        self.assertTrue(compare_rebuild_inputs(before, after, allow_authoring_update=True)['authoringChanged'])
+        after['files']['cup'] = 'changed-source'
+        with self.assertRaisesRegex(StudyError, 'files'):
+            compare_rebuild_inputs(before, after, allow_authoring_update=True)

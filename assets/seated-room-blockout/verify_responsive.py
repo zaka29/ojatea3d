@@ -16,14 +16,14 @@ from bpy_extras.object_utils import world_to_camera_view
 from mathutils import Vector
 
 from build_study import write_json
-from preflight import WORKSPACE
-from responsive import physical_digest, png_size, project_point, validate_views
-from study_contract import guard_output, require, sha256
+from preflight import HERE, WORKSPACE
+from responsive import compare_rebuild_inputs, physical_digest, png_size, project_point, validate_views
+from study_contract import collect_inputs, guard_output, require, sha256
 from validate_study import compare_values
 from verify_study import verify
 
 
-def verify_responsive(asset_root, output, comparison):
+def verify_responsive(asset_root, output, comparison, allow_authoring_update=False):
     require(bpy.app.background, 'requires fresh background Blender')
     study = Path(bpy.data.filepath).resolve()
     root = study.parent
@@ -65,13 +65,21 @@ def verify_responsive(asset_root, output, comparison):
     rebuild = 'not-requested'
     if comparison:
         other = json.loads((comparison / 'layout-contract.json').read_text())
-        for key in ('objects', 'profiles', 'room', 'reservations', 'overlays', 'coordinates', 'inputs'):
+        for key in ('objects', 'profiles', 'room', 'reservations', 'overlays', 'coordinates'):
             compare_values(data[key], other[key], 'fresh build.' + key)
+        provenance = compare_rebuild_inputs(data['inputs'], other['inputs'], allow_authoring_update=allow_authoring_update)
+        if allow_authoring_update:
+            hashes = other['inputs'].get('authoringHashes', {})
+            require(bool(hashes), 'fresh build: missing current authoring hashes')
+            actual_hashes = collect_inputs(HERE, list(hashes))
+            for name, digest in hashes.items():
+                require(actual_hashes[name]['sha256'] == digest, f'fresh build: current authoring hash differs for {name}')
         require(physical_digest(data) == physical_digest(other), 'fresh rebuild physical digest differs')
         for item in other['evidence']['previews'].values():
             png_size(comparison / item['path'], item['size'])
         rebuild = {'status': 'passed', 'physicalDigest': physical_digest(data),
-                   'contractComparison': 'physical fields and inputs within numeric tolerance; canonical physical digest identical',
+                   'contractComparison': 'physical fields/source inputs agree; canonical physical digest identical',
+                   'authoringProvenance': provenance,
                    'renderPixelIdentity': 'not-required'}
     report = {'status': 'passed', 'layoutRevision': data['layoutRevision'],
               'studySha256': sha256(study), 'contractSha256': sha256(root / 'layout-contract.json'),
@@ -92,6 +100,8 @@ if __name__ == '__main__':
     parser.add_argument('--asset-root', required=True, type=Path)
     parser.add_argument('--output-dir', required=True, type=Path)
     parser.add_argument('--compare-build', type=Path)
+    parser.add_argument('--allow-authoring-update', action='store_true',
+                        help='Explicitly allow newer authoring code while requiring identical physical data and pinned source inputs; verify rebuilt code hashes against current files.')
     args = parser.parse_args(sys.argv[sys.argv.index('--') + 1:])
     verify_responsive(args.asset_root.resolve(), args.output_dir.resolve(),
-                      args.compare_build.resolve() if args.compare_build else None)
+                      args.compare_build.resolve() if args.compare_build else None, args.allow_authoring_update)

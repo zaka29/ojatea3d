@@ -6,6 +6,7 @@ import json
 import math
 
 from study_contract import StudyError, finite, require, validate_contract
+from validate_study import compare_values
 
 
 def camera_profile(size, fov, distance):
@@ -98,9 +99,21 @@ def validate_views(data):
         require(profile.get('pixelAspect') == [1, 1], f'{name}: non-square pixels')
         require(finite(profile.get('eyeHeight')) and abs(profile['eyeHeight'] - profile['matrix'][2][3]) < 1e-6,
                 f'{name}: eyeHeight disagrees with matrix')
+        sensor = profile.get('sensorHeight')
+        require(finite(sensor) and sensor > 0, f'{name}: invalid sensorHeight')
+        require(profile.get('sensorFit') == 'VERTICAL', f'{name}: unsupported sensorFit')
         require(finite(profile.get('lensMillimetres')) and abs(profile['lensMillimetres'] -
-                12 / math.tan(math.radians(profile['verticalFovDegrees']) / 2)) < 1e-5,
-                f'{name}: lens metadata disagrees with FOV')
+                sensor / (2 * math.tan(math.radians(profile['verticalFovDegrees']) / 2))) < 1e-5,
+                f'{name}: sensorHeight/lens metadata disagrees with FOV')
+        target = profile.get('target')
+        require(isinstance(target, list) and len(target) == 3 and all(finite(v) for v in target),
+                f'{name}: target must contain three finite coordinates')
+        matrix = profile['matrix']
+        delta = [target[i] - matrix[i][3] for i in range(3)]
+        distance = math.sqrt(sum(v*v for v in delta))
+        local = [sum(matrix[j][i] * delta[j] for j in range(3)) for i in range(3)]
+        require(distance > 1e-6 and local[2] < 0 and math.hypot(local[0], local[1]) / distance < 1e-5,
+                f'{name}: target disagrees with camera forward axis (angular tolerance 1e-5 radians)')
         minimum = profile.get('minimumMarginPixels')
         require(finite(minimum) and minimum > 0, f'{name}: positive pixel margin required')
         overlays = data.get('overlays', {}).get(name, {})
@@ -146,3 +159,13 @@ def physical_digest(data):
     return canonical_digest({key: data[key] for key in (
         'schemaVersion', 'layoutRevision', 'coordinates', 'objects', 'profiles',
         'room', 'reservations', 'supportRegions', 'scoopSizing', 'overlays')})
+
+
+def compare_rebuild_inputs(before, after, *, allow_authoring_update=False):
+    if not allow_authoring_update:
+        compare_values(before, after, 'rebuild inputs')
+    else:
+        compare_values({k: v for k, v in before.items() if k != 'authoringHashes'},
+                       {k: v for k, v in after.items() if k != 'authoringHashes'}, 'rebuild inputs')
+    return {'authoringChanged': before.get('authoringHashes') != after.get('authoringHashes'),
+            'authoringUpdateExplicitlyAllowed': allow_authoring_update}

@@ -1,0 +1,85 @@
+{
+  "blenderVersion": "5.2.3 LTS",
+  "cases": [
+    {
+      "case": "baseline",
+      "expected": "passed",
+      "observed": "passed",
+      "ok": true,
+      "error": null
+    },
+    {
+      "case": "hidden-cup",
+      "expected": "rejected",
+      "observed": "passed",
+      "ok": false,
+      "error": null
+    },
+    {
+      "case": "hidden-scoop-bowl",
+      "expected": "rejected",
+      "observed": "passed",
+      "ok": false,
+      "error": null
+    },
+    {
+      "case": "hidden-furnishings",
+      "expected": "rejected",
+      "observed": "passed",
+      "ok": false,
+      "error": null
+    },
+    {
+      "case": "excluded-furnishings",
+      "expected": "rejected",
+      "observed": "rejected",
+      "ok": true,
+      "error": "table: no evaluated instance meshes"
+    },
+    {
+      "case": "cup-camera-invisible",
+      "expected": "rejected",
+      "observed": "passed",
+      "ok": false,
+      "error": null
+    },
+    {
+      "case": "key-energy",
+      "expected": "rejected",
+      "observed": "passed",
+      "ok": false,
+      "error": null
+    },
+    {
+      "case": "key-color",
+      "expected": "rejected",
+      "observed": "passed",
+      "ok": false,
+      "error": null
+    },
+    {
+      "case": "key-transform",
+      "expected": "rejected",
+      "observed": "passed",
+      "ok": false,
+      "error": null
+    },
+    {
+      "case": "hdr-strength",
+      "expected": "rejected",
+      "observed": "passed",
+      "ok": false,
+      "error": null
+    },
+    {
+      "case": "paper-emission",
+      "expected": "rejected",
+      "observed": "passed",
+      "ok": false,
+      "error": null
+    }
+  ],
+  "passed": 2,
+  "total": 11,
+  "studyUnchanged": true
+}

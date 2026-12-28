@@ -19,6 +19,7 @@ from mathutils import Vector
 from build_study import COLLECTIONS, aim, bounds_of, material, write_json
 from inspect_sources import source_matrix
 from preflight import HERE, WORKSPACE
+from render_state import verify_render_state
 from study_contract import guard_output, require, sha256, verify_inputs
 from validate_study import compare_values, validate_layout, validate_snapshot
 
@@ -37,6 +38,7 @@ def verify(asset_root, output, render):
     study = Path(bpy.data.filepath).resolve()
     contract_path = study.parent / 'layout-contract.json'
     data = json.loads(contract_path.read_text())
+    render_check = verify_render_state(bpy.context.scene, study, contract_path)
     manifest = json.loads((HERE / 'input-manifest.json').read_text())
     spec = json.loads((HERE / 'input-spec.json').read_text())
     verify_inputs(asset_root, manifest['files'])
@@ -104,7 +106,7 @@ def verify(asset_root, output, render):
     report = {'reopen': result, 'staticLayout': static, 'sourceIntegrity': 'passed',
               'sourceFilesChecked': len(manifest['files']), 'blenderVersion': bpy.app.version_string,
               'studySha256': sha256(study), 'contractSha256': sha256(contract_path),
-              'snapshot': snapshot, 'exportChecks': 'not-applicable; no GLB',
+              'snapshot': snapshot, 'renderState': render_check, 'exportChecks': 'not-applicable; no GLB',
               'renderedViews': destinations[1:], 'manualVerification': 'pending',
               'limits': ['Blender adapter coverage unmeasured', 'No motion or reach validation',
                          'Phase 3 responsive previews and overlay checks pending']}

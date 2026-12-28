@@ -17,6 +17,7 @@ from mathutils import Matrix, Vector
 
 from inspect_sources import inspect, source_matrix
 from preflight import HERE, WORKSPACE, git
+from render_state import render_manifest
 from study_contract import guard_output, require, sha256, validate_inventory, verify_inputs
 from validate_study import rectangle, validate_layout
 
@@ -119,7 +120,7 @@ def build(asset_root, output):
     require(git(asset_root, 'rev-parse', 'HEAD') == spec['commit'], 'furnishing source commit drift')
     require(git(asset_root, 'branch', '--show-current') == spec['branch'], 'furnishing source branch drift')
     verify_inputs(asset_root, manifest['files'])
-    destinations = ['seated-room-study.blend', 'layout-contract.json', 'validation-report.json']
+    destinations = ['seated-room-study.blend', 'layout-contract.json', 'validation-report.json', 'render-state.json']
     for name in destinations:
         guard_output(output / name, WORKSPACE, [asset_root / p for p in manifest['files']], background=True)
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -311,6 +312,7 @@ def build(asset_root, output):
     output.mkdir(parents=True, exist_ok=True)
     bpy.ops.wm.save_as_mainfile(filepath=str(output / destinations[0]), relative_remap=True)
     write_json(output / destinations[1], data)
+    write_json(output / 'render-state.json', render_manifest(scene, output / destinations[0], output / destinations[1]))
     write_json(output / destinations[2], {'staticLayout': validation, 'sourceIntegrity': 'passed',
                                          'blenderVersion': bpy.app.version_string,
                                          'knownLimits': data['evidence']})

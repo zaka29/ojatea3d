@@ -1,6 +1,6 @@
 # Seated room blockout
 
-Status: **in progress — authoring foundation**. Implementation was authorized on 22 November 2026; no phase or artifact approval is recorded.
+Status: **implementation and Phase 3 checkpoint complete; review fixes prepared for PR**. Revision 3 is accepted as the current static-study baseline. Render-state and camera validation fixes pass focused checks; subsequent code/spec review and finalization remain pending.
 
 - [Proposal and scope](proposal.md)
 - [Design, coordinates and handoff contract](design.md)

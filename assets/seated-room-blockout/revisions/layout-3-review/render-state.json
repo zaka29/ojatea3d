@@ -1,0 +1,1282 @@
+{
+  "schemaVersion": 1,
+  "studySha256": "1926f40c579fa9374454fb362063ccb05531e642bc84c536ef9761aecc66fbc4",
+  "contractSha256": "728117fb76b1d63a2383472a4624dcd13518f17c0a71fce535a73e2616dd336a",
+  "state": {
+    "visibility": {
+      "table": {
+        "renderable": true,
+        "blockers": []
+      },
+      "tray": {
+        "renderable": true,
+        "blockers": []
+      },
+      "kettle": {
+        "renderable": true,
+        "blockers": []
+      },
+      "caddy": {
+        "renderable": true,
+        "blockers": []
+      },
+      "kyusu": {
+        "renderable": true,
+        "blockers": []
+      },
+      "cup": {
+        "renderable": true,
+        "blockers": []
+      },
+      "scoop": {
+        "renderable": true,
+        "blockers": []
+      }
+    },
+    "lights": {
+      "gentle_fill": {
+        "type": "AREA",
+        "energy": 35.0,
+        "color": [
+          0.8199999928474426,
+          0.8999999761581421,
+          1.0
+        ],
+        "matrix": [
+          [
+            0.7071067690849304,
+            -0.46829286217689514,
+            0.5298129916191101,
+            0.800000011920929
+          ],
+          [
+            0.7071067690849304,
+            0.4682927429676056,
+            -0.5298130512237549,
+            -0.800000011920929
+          ],
+          [
+            9.538992173929728e-08,
+            0.7492687702178955,
+            0.6622660160064697,
+            1.7999999523162842
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "hideRender": false,
+        "useNodes": true,
+        "visibility": {
+          "hideRender": false,
+          "rayVisibility": {
+            "visible_camera": false,
+            "visible_diffuse": true,
+            "visible_glossy": true,
+            "visible_transmission": true,
+            "visible_volume_scatter": true,
+            "visible_shadow": true,
+            "is_holdout": false,
+            "is_shadow_catcher": true
+          },
+          "viewLayers": {
+            "ViewLayer": true
+          }
+        },
+        "shape": "SQUARE",
+        "size": 1.2000000476837158,
+        "size_y": 0.25,
+        "use_shadow": true,
+        "spread": 3.1415927410125732,
+        "normalize": true,
+        "nodes": {
+          "nodes": {
+            "Emission": {
+              "type": "ShaderNodeEmission",
+              "mute": false,
+              "inputs": {
+                "0:Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "1:Strength": 1.0,
+                "2:Weight": 0.0
+              }
+            },
+            "Light Output": {
+              "type": "ShaderNodeOutputLight",
+              "mute": false,
+              "inputs": {},
+              "is_active_output": true,
+              "target": "ALL"
+            }
+          },
+          "links": [
+            [
+              "Emission",
+              "Emission",
+              "Light Output",
+              "Surface"
+            ]
+          ]
+        }
+      },
+      "window_key": {
+        "type": "AREA",
+        "energy": 160.0,
+        "color": [
+          1.0,
+          0.8999999761581421,
+          0.7599999904632568
+        ],
+        "matrix": [
+          [
+            0.40905603766441345,
+            0.4682439863681793,
+            -0.7832118272781372,
+            -1.4500000476837158
+          ],
+          [
+            -0.9125092625617981,
+            0.20990252494812012,
+            -0.3510950803756714,
+            -0.6499999761581421
+          ],
+          [
+            -1.8901033627116703e-08,
+            0.8583055734634399,
+            0.5131388902664185,
+            1.75
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "hideRender": false,
+        "useNodes": true,
+        "visibility": {
+          "hideRender": false,
+          "rayVisibility": {
+            "visible_camera": false,
+            "visible_diffuse": true,
+            "visible_glossy": true,
+            "visible_transmission": true,
+            "visible_volume_scatter": true,
+            "visible_shadow": true,
+            "is_holdout": false,
+            "is_shadow_catcher": true
+          },
+          "viewLayers": {
+            "ViewLayer": true
+          }
+        },
+        "shape": "SQUARE",
+        "size": 1.399999976158142,
+        "size_y": 0.25,
+        "use_shadow": true,
+        "spread": 3.1415927410125732,
+        "normalize": true,
+        "nodes": {
+          "nodes": {
+            "Emission": {
+              "type": "ShaderNodeEmission",
+              "mute": false,
+              "inputs": {
+                "0:Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "1:Strength": 1.0,
+                "2:Weight": 0.0
+              }
+            },
+            "Light Output": {
+              "type": "ShaderNodeOutputLight",
+              "mute": false,
+              "inputs": {},
+              "is_active_output": true,
+              "target": "ALL"
+            }
+          },
+          "links": [
+            [
+              "Emission",
+              "Emission",
+              "Light Output",
+              "Surface"
+            ]
+          ]
+        }
+      }
+    },
+    "world": {
+      "nodes": {
+        "Background": {
+          "type": "ShaderNodeBackground",
+          "mute": false,
+          "inputs": {
+            "0:Color": [
+              0.05000000074505806,
+              0.05000000074505806,
+              0.05000000074505806,
+              1.0
+            ],
+            "1:Strength": 0.07999999821186066,
+            "2:Weight": 0.0
+          }
+        },
+        "Environment Texture": {
+          "type": "ShaderNodeTexEnvironment",
+          "mute": false,
+          "inputs": {
+            "0:Vector": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "projection": "EQUIRECTANGULAR",
+          "interpolation": "Linear",
+          "image": {
+            "sha256": "a02c9615adeba91a753c3e4737c3ce7a719273df822eeaa85d24982bd43c9ecb",
+            "colorSpace": "Linear Rec.709",
+            "alphaMode": "PREMUL",
+            "source": "FILE"
+          }
+        },
+        "World Output": {
+          "type": "ShaderNodeOutputWorld",
+          "mute": false,
+          "inputs": {},
+          "is_active_output": true,
+          "target": "ALL"
+        }
+      },
+      "links": [
+        [
+          "Background",
+          "Background",
+          "World Output",
+          "Surface"
+        ],
+        [
+          "Environment Texture",
+          "Color",
+          "Background",
+          "Color"
+        ]
+      ]
+    },
+    "materials": {
+      "definitions": {
+        "Room | dark timber": {
+          "useNodes": true,
+          "diffuseColor": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "nodes": {
+            "nodes": {
+              "Material Output": {
+                "type": "ShaderNodeOutputMaterial",
+                "mute": false,
+                "inputs": {
+                  "2:Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "3:Thickness": 0.0
+                },
+                "is_active_output": true,
+                "target": "ALL"
+              },
+              "Principled BSDF": {
+                "type": "ShaderNodeBsdfPrincipled",
+                "mute": false,
+                "inputs": {
+                  "0:Base Color": [
+                    0.052000001072883606,
+                    0.03400000184774399,
+                    0.02199999988079071,
+                    1.0
+                  ],
+                  "1:Metallic": 0.0,
+                  "2:Roughness": 0.800000011920929,
+                  "3:IOR": 1.5,
+                  "4:Alpha": 1.0,
+                  "5:Thin Wall": false,
+                  "6:Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "7:Weight": 0.0,
+                  "8:Diffuse Roughness": 0.0,
+                  "9:Subsurface Weight": 0.0,
+                  "10:Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "11:Subsurface Scale": 0.004999999888241291,
+                  "12:Subsurface IOR": 1.399999976158142,
+                  "13:Subsurface Anisotropy": 0.0,
+                  "14:Specular IOR Level": 0.5,
+                  "15:Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "16:Anisotropic": 0.0,
+                  "17:Anisotropic Rotation": 0.0,
+                  "18:Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "19:Transmission Weight": 0.0,
+                  "20:Coat Weight": 0.0,
+                  "21:Coat Roughness": 0.029999999329447746,
+                  "22:Coat IOR": 1.5,
+                  "23:Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "24:Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "25:Sheen Weight": 0.0,
+                  "26:Sheen Roughness": 0.5,
+                  "27:Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "28:Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "29:Emission Strength": 0.0,
+                  "30:Thin Film Thickness": 0.0,
+                  "31:Thin Film IOR": 1.3300000429153442
+                },
+                "distribution": "MULTI_GGX",
+                "subsurface_method": "RANDOM_WALK"
+              }
+            },
+            "links": [
+              [
+                "Principled BSDF",
+                "BSDF",
+                "Material Output",
+                "Surface"
+              ]
+            ]
+          }
+        },
+        "Room | diffuse paper": {
+          "useNodes": true,
+          "diffuseColor": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "nodes": {
+            "nodes": {
+              "Material Output": {
+                "type": "ShaderNodeOutputMaterial",
+                "mute": false,
+                "inputs": {
+                  "2:Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "3:Thickness": 0.0
+                },
+                "is_active_output": true,
+                "target": "ALL"
+              },
+              "Principled BSDF": {
+                "type": "ShaderNodeBsdfPrincipled",
+                "mute": false,
+                "inputs": {
+                  "0:Base Color": [
+                    0.7799999713897705,
+                    0.7099999785423279,
+                    0.5699999928474426,
+                    1.0
+                  ],
+                  "1:Metallic": 0.0,
+                  "2:Roughness": 0.800000011920929,
+                  "3:IOR": 1.5,
+                  "4:Alpha": 1.0,
+                  "5:Thin Wall": false,
+                  "6:Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "7:Weight": 0.0,
+                  "8:Diffuse Roughness": 0.0,
+                  "9:Subsurface Weight": 0.0,
+                  "10:Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "11:Subsurface Scale": 0.004999999888241291,
+                  "12:Subsurface IOR": 1.399999976158142,
+                  "13:Subsurface Anisotropy": 0.0,
+                  "14:Specular IOR Level": 0.5,
+                  "15:Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "16:Anisotropic": 0.0,
+                  "17:Anisotropic Rotation": 0.0,
+                  "18:Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "19:Transmission Weight": 0.0,
+                  "20:Coat Weight": 0.0,
+                  "21:Coat Roughness": 0.029999999329447746,
+                  "22:Coat IOR": 1.5,
+                  "23:Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "24:Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "25:Sheen Weight": 0.0,
+                  "26:Sheen Roughness": 0.5,
+                  "27:Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "28:Emission Color": [
+                    0.800000011920929,
+                    0.7300000190734863,
+                    0.6000000238418579,
+                    1.0
+                  ],
+                  "29:Emission Strength": 0.3499999940395355,
+                  "30:Thin Film Thickness": 0.0,
+                  "31:Thin Film IOR": 1.3300000429153442
+                },
+                "distribution": "MULTI_GGX",
+                "subsurface_method": "RANDOM_WALK"
+              }
+            },
+            "links": [
+              [
+                "Principled BSDF",
+                "BSDF",
+                "Material Output",
+                "Surface"
+              ]
+            ]
+          }
+        },
+        "Room | warm floor": {
+          "useNodes": true,
+          "diffuseColor": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "nodes": {
+            "nodes": {
+              "Material Output": {
+                "type": "ShaderNodeOutputMaterial",
+                "mute": false,
+                "inputs": {
+                  "2:Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "3:Thickness": 0.0
+                },
+                "is_active_output": true,
+                "target": "ALL"
+              },
+              "Principled BSDF": {
+                "type": "ShaderNodeBsdfPrincipled",
+                "mute": false,
+                "inputs": {
+                  "0:Base Color": [
+                    0.20000000298023224,
+                    0.15000000596046448,
+                    0.10000000149011612,
+                    1.0
+                  ],
+                  "1:Metallic": 0.0,
+                  "2:Roughness": 0.800000011920929,
+                  "3:IOR": 1.5,
+                  "4:Alpha": 1.0,
+                  "5:Thin Wall": false,
+                  "6:Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "7:Weight": 0.0,
+                  "8:Diffuse Roughness": 0.0,
+                  "9:Subsurface Weight": 0.0,
+                  "10:Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "11:Subsurface Scale": 0.004999999888241291,
+                  "12:Subsurface IOR": 1.399999976158142,
+                  "13:Subsurface Anisotropy": 0.0,
+                  "14:Specular IOR Level": 0.5,
+                  "15:Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "16:Anisotropic": 0.0,
+                  "17:Anisotropic Rotation": 0.0,
+                  "18:Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "19:Transmission Weight": 0.0,
+                  "20:Coat Weight": 0.0,
+                  "21:Coat Roughness": 0.029999999329447746,
+                  "22:Coat IOR": 1.5,
+                  "23:Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "24:Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "25:Sheen Weight": 0.0,
+                  "26:Sheen Roughness": 0.5,
+                  "27:Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "28:Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "29:Emission Strength": 0.0,
+                  "30:Thin Film Thickness": 0.0,
+                  "31:Thin Film IOR": 1.3300000429153442
+                },
+                "distribution": "MULTI_GGX",
+                "subsurface_method": "RANDOM_WALK"
+              }
+            },
+            "links": [
+              [
+                "Principled BSDF",
+                "BSDF",
+                "Material Output",
+                "Surface"
+              ]
+            ]
+          }
+        },
+        "Room | warm plaster": {
+          "useNodes": true,
+          "diffuseColor": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "nodes": {
+            "nodes": {
+              "Material Output": {
+                "type": "ShaderNodeOutputMaterial",
+                "mute": false,
+                "inputs": {
+                  "2:Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "3:Thickness": 0.0
+                },
+                "is_active_output": true,
+                "target": "ALL"
+              },
+              "Principled BSDF": {
+                "type": "ShaderNodeBsdfPrincipled",
+                "mute": false,
+                "inputs": {
+                  "0:Base Color": [
+                    0.5799999833106995,
+                    0.5099999904632568,
+                    0.4000000059604645,
+                    1.0
+                  ],
+                  "1:Metallic": 0.0,
+                  "2:Roughness": 0.800000011920929,
+                  "3:IOR": 1.5,
+                  "4:Alpha": 1.0,
+                  "5:Thin Wall": false,
+                  "6:Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "7:Weight": 0.0,
+                  "8:Diffuse Roughness": 0.0,
+                  "9:Subsurface Weight": 0.0,
+                  "10:Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "11:Subsurface Scale": 0.004999999888241291,
+                  "12:Subsurface IOR": 1.399999976158142,
+                  "13:Subsurface Anisotropy": 0.0,
+                  "14:Specular IOR Level": 0.5,
+                  "15:Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "16:Anisotropic": 0.0,
+                  "17:Anisotropic Rotation": 0.0,
+                  "18:Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "19:Transmission Weight": 0.0,
+                  "20:Coat Weight": 0.0,
+                  "21:Coat Roughness": 0.029999999329447746,
+                  "22:Coat IOR": 1.5,
+                  "23:Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "24:Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "25:Sheen Weight": 0.0,
+                  "26:Sheen Roughness": 0.5,
+                  "27:Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "28:Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "29:Emission Strength": 0.0,
+                  "30:Thin Film Thickness": 0.0,
+                  "31:Thin Film IOR": 1.3300000429153442
+                },
+                "distribution": "MULTI_GGX",
+                "subsurface_method": "RANDOM_WALK"
+              }
+            },
+            "links": [
+              [
+                "Principled BSDF",
+                "BSDF",
+                "Material Output",
+                "Surface"
+              ]
+            ]
+          }
+        },
+        "Scoop | pale bamboo study": {
+          "useNodes": true,
+          "diffuseColor": [
+            0.800000011920929,
+            0.800000011920929,
+            0.800000011920929,
+            1.0
+          ],
+          "nodes": {
+            "nodes": {
+              "Material Output": {
+                "type": "ShaderNodeOutputMaterial",
+                "mute": false,
+                "inputs": {
+                  "2:Displacement": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "3:Thickness": 0.0
+                },
+                "is_active_output": true,
+                "target": "ALL"
+              },
+              "Principled BSDF": {
+                "type": "ShaderNodeBsdfPrincipled",
+                "mute": false,
+                "inputs": {
+                  "0:Base Color": [
+                    0.6200000047683716,
+                    0.4399999976158142,
+                    0.2199999988079071,
+                    1.0
+                  ],
+                  "1:Metallic": 0.0,
+                  "2:Roughness": 0.6000000238418579,
+                  "3:IOR": 1.5,
+                  "4:Alpha": 1.0,
+                  "5:Thin Wall": false,
+                  "6:Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "7:Weight": 0.0,
+                  "8:Diffuse Roughness": 0.0,
+                  "9:Subsurface Weight": 0.0,
+                  "10:Subsurface Radius": [
+                    1.0,
+                    0.20000000298023224,
+                    0.10000000149011612
+                  ],
+                  "11:Subsurface Scale": 0.004999999888241291,
+                  "12:Subsurface IOR": 1.399999976158142,
+                  "13:Subsurface Anisotropy": 0.0,
+                  "14:Specular IOR Level": 0.5,
+                  "15:Specular Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "16:Anisotropic": 0.0,
+                  "17:Anisotropic Rotation": 0.0,
+                  "18:Tangent": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "19:Transmission Weight": 0.0,
+                  "20:Coat Weight": 0.0,
+                  "21:Coat Roughness": 0.029999999329447746,
+                  "22:Coat IOR": 1.5,
+                  "23:Coat Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "24:Coat Normal": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "25:Sheen Weight": 0.0,
+                  "26:Sheen Roughness": 0.5,
+                  "27:Sheen Tint": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "28:Emission Color": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "29:Emission Strength": 0.0,
+                  "30:Thin Film Thickness": 0.0,
+                  "31:Thin Film IOR": 1.3300000429153442
+                },
+                "distribution": "MULTI_GGX",
+                "subsurface_method": "RANDOM_WALK"
+              }
+            },
+            "links": [
+              [
+                "Principled BSDF",
+                "BSDF",
+                "Material Output",
+                "Surface"
+              ]
+            ]
+          }
+        }
+      },
+      "assignments": {
+        "diffuse_paper_window": {
+          "materials": [
+            "Room | diffuse paper"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "left_wall_high": {
+          "materials": [
+            "Room | warm plaster"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "left_wall_low": {
+          "materials": [
+            "Room | warm plaster"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "left_wall_rear": {
+          "materials": [
+            "Room | warm plaster"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "rear_crossbeam": {
+          "materials": [
+            "Room | dark timber"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "rear_plaster": {
+          "materials": [
+            "Room | warm plaster"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "rear_post_-1.58": {
+          "materials": [
+            "Room | dark timber"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "rear_post_1.58": {
+          "materials": [
+            "Room | dark timber"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "room_floor": {
+          "materials": [
+            "Room | warm floor"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "scoop_bowl": {
+          "materials": [
+            "Scoop | pale bamboo study"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "scoop_handle": {
+          "materials": [
+            "Scoop | pale bamboo study"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "window_mullion_-0.28": {
+          "materials": [
+            "Room | dark timber"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "window_mullion_-0.92": {
+          "materials": [
+            "Room | dark timber"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "window_mullion_-1.55": {
+          "materials": [
+            "Room | dark timber"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "window_mullion_0.35": {
+          "materials": [
+            "Room | dark timber"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "window_rail_1": {
+          "materials": [
+            "Room | dark timber"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "window_rail_1.6": {
+          "materials": [
+            "Room | dark timber"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        },
+        "window_rail_2.2": {
+          "materials": [
+            "Room | dark timber"
+          ],
+          "visibility": {
+            "hideRender": false,
+            "rayVisibility": {
+              "visible_camera": true,
+              "visible_diffuse": true,
+              "visible_glossy": true,
+              "visible_transmission": true,
+              "visible_volume_scatter": true,
+              "visible_shadow": true,
+              "is_holdout": false,
+              "is_shadow_catcher": false
+            },
+            "viewLayers": {
+              "ViewLayer": true
+            }
+          }
+        }
+      }
+    },
+    "cameras": {
+      "CAMERA_desktop": {
+        "sensorFit": "VERTICAL",
+        "sensorHeight": 24.0,
+        "lens": 30.463775634765625,
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "dofEnabled": false,
+        "focusDistance": 10.0,
+        "focusObject": null,
+        "fstop": 2.799999952316284,
+        "blades": 0,
+        "ratio": 1.0,
+        "rotation": 0.0
+      },
+      "CAMERA_portrait": {
+        "sensorFit": "VERTICAL",
+        "sensorHeight": 24.0,
+        "lens": 26.952442169189453,
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "dofEnabled": false,
+        "focusDistance": 10.0,
+        "focusObject": null,
+        "fstop": 2.799999952316284,
+        "blades": 0,
+        "ratio": 1.0,
+        "rotation": 0.0
+      }
+    },
+    "viewLayers": {
+      "ViewLayer": true
+    }
+  }
+}
